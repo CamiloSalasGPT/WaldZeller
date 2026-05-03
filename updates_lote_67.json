@@ -1,0 +1,49 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  62,
+                        "col":  "F",
+                        "value":  "California, Estados Unidos / Oaxaca, México"
+                    },
+                    {
+                        "row":  62,
+                        "col":  "AQ",
+                        "value":  "Artista"
+                    },
+                    {
+                        "row":  62,
+                        "col":  "AR",
+                        "value":  "Pintora"
+                    },
+                    {
+                        "row":  62,
+                        "col":  "AS",
+                        "value":  "Docente de arte"
+                    },
+                    {
+                        "row":  62,
+                        "col":  "AT",
+                        "value":  "Artes visuales; pintura; red cultural entre California y Oaxaca"
+                    },
+                    {
+                        "row":  62,
+                        "col":  "AU",
+                        "value":  "https://www.cityofpaloalto.org/files/assets/public/v/1/agendas-minutes-reports/reports/city-manager-reports-cmrs/year-archive/2010/communityenv-info-item.pdf"
+                    },
+                    {
+                        "row":  62,
+                        "col":  "AV",
+                        "value":  "https://caselaw.findlaw.com/ca-supreme-court/1230708.html"
+                    },
+                    {
+                        "row":  62,
+                        "col":  "AW",
+                        "value":  "https://www.corpus.org/?catid=14\u0026id=76%3Aduryea-john\u0026view=article"
+                    },
+                    {
+                        "row":  62,
+                        "col":  "AY",
+                        "value":  "completado_lote_67"
+                    }
+                ]
+}

@@ -1,0 +1,49 @@
+{
+    "updates":  [
+                    {
+                        "row":  347,
+                        "col":  "F",
+                        "value":  "Isla Negra / El Quisco, Region de Valparaiso, Chile"
+                    },
+                    {
+                        "row":  347,
+                        "col":  "AQ",
+                        "value":  "Ilustradora"
+                    },
+                    {
+                        "row":  347,
+                        "col":  "AR",
+                        "value":  "Artesana"
+                    },
+                    {
+                        "row":  347,
+                        "col":  "AS",
+                        "value":  "Divulgadora cultural"
+                    },
+                    {
+                        "row":  347,
+                        "col":  "AT",
+                        "value":  "Ilustracion de aves chilenas y trabajo editorial/artesanal desde el litoral central; acuarela y tinta; conversatorios y productos ilustrados vinculados a fauna y patrimonio local"
+                    },
+                    {
+                        "row":  347,
+                        "col":  "AU",
+                        "value":  "https://akanniediciones.com/producto/plumas-memorice-de-aves-chilenas/"
+                    },
+                    {
+                        "row":  347,
+                        "col":  "AV",
+                        "value":  "https://www.radiofestival.cl/artesanias-tradicionales-de-el-quisco-llegan-al-centro-cultural-montecarmelo-de-providencia/"
+                    },
+                    {
+                        "row":  347,
+                        "col":  "AW",
+                        "value":  "https://cuartopropio.com/libro/pajareria-chilena-ilustrada/"
+                    },
+                    {
+                        "row":  347,
+                        "col":  "AY",
+                        "value":  "completado_lote_95"
+                    }
+                ]
+}

@@ -1,0 +1,58 @@
+{
+  "updates": [
+    { "row": 92, "col": "D", "value": "1939" },
+    { "row": 92, "col": "E", "value": "2024" },
+    { "row": 92, "col": "F", "value": "Bonnievale, Sudafrica" },
+    { "row": 92, "col": "G", "value": "Paris" },
+    { "row": 92, "col": "AQ", "value": "Poeta" },
+    { "row": 92, "col": "AR", "value": "Escritor" },
+    { "row": 92, "col": "AT", "value": "Literatura sudafricana (Sestigers) y activismo antiapartheid" },
+    { "row": 92, "col": "AU", "value": "https://es.wikipedia.org/wiki/Breyten_Breytenbach" },
+    { "row": 92, "col": "AV", "value": "https://www.poetryfoundation.org/articles/1759744/we-live-in-dark-times" },
+    { "row": 92, "col": "AW", "value": "" },
+    { "row": 92, "col": "AY", "value": "completado_lote_35" },
+
+    { "row": 250, "col": "F", "value": "Dunkirk, Nueva York" },
+    { "row": 250, "col": "AQ", "value": "Artista" },
+    { "row": 250, "col": "AR", "value": "Collagista" },
+    { "row": 250, "col": "AT", "value": "Collage y assemblage (EE.UU.)" },
+    { "row": 250, "col": "AU", "value": "https://www.cornersgallery.com/on-edge" },
+    { "row": 250, "col": "AV", "value": "https://www.artsy.net/show/resource-art-philip-kuznicki-parade/info" },
+    { "row": 250, "col": "AW", "value": "" },
+    { "row": 250, "col": "AY", "value": "completado_lote_35" },
+
+    { "row": 266, "col": "AQ", "value": "Traductora" },
+    { "row": 266, "col": "AR", "value": "Editora" },
+    { "row": 266, "col": "AT", "value": "Traduccion literaria (poesia latinoamericana)" },
+    { "row": 266, "col": "AU", "value": "https://www.ucpress.edu/books/unthinkable-tenderness/paper" },
+    { "row": 266, "col": "AV", "value": "https://www.degruyterbrill.com/document/doi/10.1525/9780520918023/html?lang=en" },
+    { "row": 266, "col": "AW", "value": "" },
+    { "row": 266, "col": "AY", "value": "completado_lote_35" },
+
+    { "row": 278, "col": "AQ", "value": "Escritora" },
+    { "row": 278, "col": "AR", "value": "Biografa" },
+    { "row": 278, "col": "AT", "value": "Biografia de Rodolfo Morales (pintura y cultura en Oaxaca)" },
+    { "row": 278, "col": "AU", "value": "https://www.informador.mx/Cultura/Una-decada-sin-Rodolfo-Morales-20110130-0209.html" },
+    { "row": 278, "col": "AV", "value": "https://www.fcrom.org.mx/acerca.php" },
+    { "row": 278, "col": "AW", "value": "" },
+    { "row": 278, "col": "AY", "value": "completado_lote_35" },
+
+    { "row": 297, "col": "AQ", "value": "Artista visual" },
+    { "row": 297, "col": "AR", "value": "Collagista" },
+    { "row": 297, "col": "AT", "value": "Collage (surrealismo) en Oaxaca; vinculo con Ludwig Zeller" },
+    { "row": 297, "col": "AU", "value": "https://www.nvinoticias.com/oaxaca/general/el-collage-como-un-ejercicio-de-libertad-cesar-mayoral-en-oaxaca/150039" },
+    { "row": 297, "col": "AV", "value": "https://oaxaca.media/2023/08/misterios-gozosos/" },
+    { "row": 297, "col": "AW", "value": "" },
+    { "row": 297, "col": "AY", "value": "completado_lote_35" },
+
+    { "row": 312, "col": "D", "value": "1942" },
+    { "row": 312, "col": "F", "value": "Annapolis Royal, Nueva Escocia" },
+    { "row": 312, "col": "AQ", "value": "Encuadernador" },
+    { "row": 312, "col": "AR", "value": "Impresor tipografico" },
+    { "row": 312, "col": "AT", "value": "Encuadernacion e impresion tipografica en hebreo (Jerusalen)" },
+    { "row": 312, "col": "AU", "value": "https://www.ismardavidarchive.org/indexofnames/about-yehuda-miklaf/" },
+    { "row": 312, "col": "AV", "value": "https://forward.com/culture/185727/meet-the-popes-jewish-bookbinder/" },
+    { "row": 312, "col": "AW", "value": "" },
+    { "row": 312, "col": "AY", "value": "completado_lote_35" }
+  ]
+}

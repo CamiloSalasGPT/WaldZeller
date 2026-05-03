@@ -1,0 +1,5 @@
+.xlstmp/
+~$*
+_tmp_*
+test_*.json
+updates_lote_test_*.json

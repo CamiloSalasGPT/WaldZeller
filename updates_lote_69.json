@@ -1,0 +1,54 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  258,
+                        "col":  "D",
+                        "value":  "1953"
+                    },
+                    {
+                        "row":  258,
+                        "col":  "F",
+                        "value":  "Bangor, Maine / Stamford, Connecticut, Estados Unidos"
+                    },
+                    {
+                        "row":  258,
+                        "col":  "AQ",
+                        "value":  "Poeta"
+                    },
+                    {
+                        "row":  258,
+                        "col":  "AR",
+                        "value":  "Himnógrafo"
+                    },
+                    {
+                        "row":  258,
+                        "col":  "AS",
+                        "value":  "Artista visual"
+                    },
+                    {
+                        "row":  258,
+                        "col":  "AT",
+                        "value":  "Poesía sagrada y secular; escritura de himnos; collage en papel; canto coral en Star-Scape Singers"
+                    },
+                    {
+                        "row":  258,
+                        "col":  "AU",
+                        "value":  "https://www.selahpub.com/SelahPeople/Leach.html"
+                    },
+                    {
+                        "row":  258,
+                        "col":  "AV",
+                        "value":  "https://www.kgmfoundation.org/star-scape-singers/"
+                    },
+                    {
+                        "row":  258,
+                        "col":  "AW",
+                        "value":  "https://www.adlibris.com/sv-FI/bok/salt-9781312528116"
+                    },
+                    {
+                        "row":  258,
+                        "col":  "AY",
+                        "value":  "completado_lote_69"
+                    }
+                ]
+}

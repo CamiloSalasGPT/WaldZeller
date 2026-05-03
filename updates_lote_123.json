@@ -1,0 +1,44 @@
+{
+  "updates": [
+    {
+      "row": 118,
+      "col": "AQ",
+      "value": "Serie documental"
+    },
+    {
+      "row": 118,
+      "col": "AR",
+      "value": "Correspondencia"
+    },
+    {
+      "row": 118,
+      "col": "AS",
+      "value": "Correspondencia enviada"
+    },
+    {
+      "row": 118,
+      "col": "AT",
+      "value": "Serie documental de correspondencia enviada; volumen 3 del conjunto, con cartas despachadas por el productor del archivo entre septiembre de 1988 y junio de 1993"
+    },
+    {
+      "row": 118,
+      "col": "AU",
+      "value": "https://dictionary.archivists.org/entry/out-letter.html"
+    },
+    {
+      "row": 118,
+      "col": "AV",
+      "value": "https://dictionary.archivists.org/entry/correspondence.html"
+    },
+    {
+      "row": 118,
+      "col": "AW",
+      "value": "https://dictionary.archivists.org/entry/letterbook.html"
+    },
+    {
+      "row": 118,
+      "col": "AY",
+      "value": "completado_lote_123"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+    "updates":  [
+                    {
+                        "row":  322,
+                        "col":  "F",
+                        "value":  "Santiago, Chile"
+                    },
+                    {
+                        "row":  322,
+                        "col":  "AQ",
+                        "value":  "Pintor"
+                    },
+                    {
+                        "row":  322,
+                        "col":  "AR",
+                        "value":  "Profesor de artes plasticas"
+                    },
+                    {
+                        "row":  322,
+                        "col":  "AS",
+                        "value":  "Artista visual"
+                    },
+                    {
+                        "row":  322,
+                        "col":  "AT",
+                        "value":  "Pintura y collage con pastel, papeles, letras y frases; exploracion de estructuras ingenieriles y arquitectonicas con sensibilidad social y labor docente en artes plasticas"
+                    },
+                    {
+                        "row":  322,
+                        "col":  "AU",
+                        "value":  "https://culturadigital.udp.cl/dev/wp-content/uploads/2023/08/LN_1971_10_24.pdf"
+                    },
+                    {
+                        "row":  322,
+                        "col":  "AV",
+                        "value":  "https://culturadigital.udp.cl/dev/wp-content/uploads/2023/08/LN_1972_01_16.pdf"
+                    },
+                    {
+                        "row":  322,
+                        "col":  "AW",
+                        "value":  "https://culturadigital.udp.cl/dev/wp-content/uploads/2023/05/LN_1964_07_14.pdf"
+                    },
+                    {
+                        "row":  322,
+                        "col":  "AY",
+                        "value":  "completado_lote_108"
+                    }
+                ]
+}

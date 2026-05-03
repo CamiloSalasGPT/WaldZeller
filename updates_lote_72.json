@@ -1,0 +1,54 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  143,
+                        "col":  "D",
+                        "value":  "1922"
+                    },
+                    {
+                        "row":  143,
+                        "col":  "F",
+                        "value":  "Santiago, Chile"
+                    },
+                    {
+                        "row":  143,
+                        "col":  "AQ",
+                        "value":  "Escritor"
+                    },
+                    {
+                        "row":  143,
+                        "col":  "AR",
+                        "value":  "Crítico literario"
+                    },
+                    {
+                        "row":  143,
+                        "col":  "AS",
+                        "value":  "Ensayista"
+                    },
+                    {
+                        "row":  143,
+                        "col":  "AT",
+                        "value":  "Literatura chilena; crítica literaria; ensayos estéticos y correspondencia intelectual"
+                    },
+                    {
+                        "row":  143,
+                        "col":  "AU",
+                        "value":  "https://www.chilepatrimonios.gob.cl/ficha?doi=03BND-RC0025441"
+                    },
+                    {
+                        "row":  143,
+                        "col":  "AV",
+                        "value":  "https://www.bibliotecanacionaldigital.gob.cl/bnd/623/w3-article-352028.html"
+                    },
+                    {
+                        "row":  143,
+                        "col":  "AW",
+                        "value":  "https://www.bibliotecanacionaldigital.gob.cl/bnd/623/w3-article-330370.html"
+                    },
+                    {
+                        "row":  143,
+                        "col":  "AY",
+                        "value":  "completado_lote_72"
+                    }
+                ]
+}

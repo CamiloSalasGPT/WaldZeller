@@ -1,0 +1,44 @@
+{
+  "updates": [
+    {
+      "row": 116,
+      "col": "AQ",
+      "value": "Serie documental"
+    },
+    {
+      "row": 116,
+      "col": "AR",
+      "value": "Correspondencia"
+    },
+    {
+      "row": 116,
+      "col": "AS",
+      "value": "Correspondencia enviada"
+    },
+    {
+      "row": 116,
+      "col": "AT",
+      "value": "Serie documental de correspondencia enviada; volumen 1 del conjunto, con cartas despachadas por el productor del archivo entre agosto de 1970 y diciembre de 1986"
+    },
+    {
+      "row": 116,
+      "col": "AU",
+      "value": "https://dictionary.archivists.org/entry/out-letter.html"
+    },
+    {
+      "row": 116,
+      "col": "AV",
+      "value": "https://dictionary.archivists.org/entry/correspondence.html"
+    },
+    {
+      "row": 116,
+      "col": "AW",
+      "value": "https://dictionary.archivists.org/entry/letterbook.html"
+    },
+    {
+      "row": 116,
+      "col": "AY",
+      "value": "completado_lote_121"
+    }
+  ]
+}

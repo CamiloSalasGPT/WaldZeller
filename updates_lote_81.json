@@ -1,0 +1,49 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  253,
+                        "col":  "F",
+                        "value":  "Ciudad de México / Oaxaca, México"
+                    },
+                    {
+                        "row":  253,
+                        "col":  "AQ",
+                        "value":  "Artista visual"
+                    },
+                    {
+                        "row":  253,
+                        "col":  "AR",
+                        "value":  "Escultora"
+                    },
+                    {
+                        "row":  253,
+                        "col":  "AS",
+                        "value":  "Instaladora"
+                    },
+                    {
+                        "row":  253,
+                        "col":  "AT",
+                        "value":  "Escultura e instalación ecológica; reciclaje y conciencia ambiental; cruces entre psicología, arte-terapia y creación plástica"
+                    },
+                    {
+                        "row":  253,
+                        "col":  "AU",
+                        "value":  "https://sic.cultura.gob.mx/ficha.php?table=artista\u0026table_id=353"
+                    },
+                    {
+                        "row":  253,
+                        "col":  "AV",
+                        "value":  "https://www.lamanomagica.com/?p=2348"
+                    },
+                    {
+                        "row":  253,
+                        "col":  "AW",
+                        "value":  "https://pagina3.mx/2018/01/seis-artistas-oaxaquenos-hermanan-a-mexico-y-chile-con-su-obra-conexion-oaxaca/"
+                    },
+                    {
+                        "row":  253,
+                        "col":  "AY",
+                        "value":  "completado_lote_81"
+                    }
+                ]
+}

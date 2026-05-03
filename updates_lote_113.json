@@ -1,0 +1,49 @@
+{
+    "updates":  [
+                    {
+                        "row":  239,
+                        "col":  "F",
+                        "value":  "Ocean Beach, California, United States"
+                    },
+                    {
+                        "row":  239,
+                        "col":  "AQ",
+                        "value":  "Inventor"
+                    },
+                    {
+                        "row":  239,
+                        "col":  "AR",
+                        "value":  "Disenador de dispositivos medicos"
+                    },
+                    {
+                        "row":  239,
+                        "col":  "AS",
+                        "value":  "Innovador biomedico"
+                    },
+                    {
+                        "row":  239,
+                        "col":  "AT",
+                        "value":  "Inventor ligado a BlueSky Medical Group; desarrollo sistemas de presion negativa para tratamiento de heridas y dispositivos terapeuticos de vacio"
+                    },
+                    {
+                        "row":  239,
+                        "col":  "AU",
+                        "value":  "https://idiyas.com/patent/badge/8100887"
+                    },
+                    {
+                        "row":  239,
+                        "col":  "AV",
+                        "value":  "https://idiyas.com/patent/badge/7776028"
+                    },
+                    {
+                        "row":  239,
+                        "col":  "AW",
+                        "value":  "https://patents.google.com/patent/US20100305549A1/en"
+                    },
+                    {
+                        "row":  239,
+                        "col":  "AY",
+                        "value":  "completado_lote_113"
+                    }
+                ]
+}

@@ -1,0 +1,49 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  50,
+                        "col":  "F",
+                        "value":  "Argentina"
+                    },
+                    {
+                        "row":  50,
+                        "col":  "AQ",
+                        "value":  "Director cinematográfico"
+                    },
+                    {
+                        "row":  50,
+                        "col":  "AR",
+                        "value":  "Guionista"
+                    },
+                    {
+                        "row":  50,
+                        "col":  "AS",
+                        "value":  "Documentalista"
+                    },
+                    {
+                        "row":  50,
+                        "col":  "AT",
+                        "value":  "Cine argentino; cortometraje, documental y largometraje"
+                    },
+                    {
+                        "row":  50,
+                        "col":  "AU",
+                        "value":  "https://cinenacional.com/pelicula/estadio"
+                    },
+                    {
+                        "row":  50,
+                        "col":  "AV",
+                        "value":  "https://cinenacional.com/pelicula/epocas-y-estilos"
+                    },
+                    {
+                        "row":  50,
+                        "col":  "AW",
+                        "value":  "https://cinenacional.com/pelicula/sombras-en-el-cielo"
+                    },
+                    {
+                        "row":  50,
+                        "col":  "AY",
+                        "value":  "completado_lote_62"
+                    }
+                ]
+}

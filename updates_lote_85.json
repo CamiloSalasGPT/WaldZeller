@@ -1,0 +1,49 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  412,
+                        "col":  "F",
+                        "value":  "Delaware, Estados Unidos"
+                    },
+                    {
+                        "row":  412,
+                        "col":  "AQ",
+                        "value":  "Fotógrafo"
+                    },
+                    {
+                        "row":  412,
+                        "col":  "AR",
+                        "value":  "Artista visual"
+                    },
+                    {
+                        "row":  412,
+                        "col":  "AS",
+                        "value":  "Expositor"
+                    },
+                    {
+                        "row":  412,
+                        "col":  "AT",
+                        "value":  "Fotografía contemporánea del entorno cotidiano y construido; color, humor visual y escenas ordinarias transformadas en arte"
+                    },
+                    {
+                        "row":  412,
+                        "col":  "AU",
+                        "value":  "https://www.delawarepublic.org/show/the-green/2026-01-30/arts-playlist-christopher-starrs-for-granted"
+                    },
+                    {
+                        "row":  412,
+                        "col":  "AV",
+                        "value":  "https://news.delaware.gov/tag/christopher-starr/"
+                    },
+                    {
+                        "row":  412,
+                        "col":  "AW",
+                        "value":  "https://www.delawarepublic.org/show/the-green/2026-01-30/the-green-january-30-2026"
+                    },
+                    {
+                        "row":  412,
+                        "col":  "AY",
+                        "value":  "completado_lote_85"
+                    }
+                ]
+}

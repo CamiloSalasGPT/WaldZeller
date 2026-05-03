@@ -1,0 +1,59 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  171,
+                        "col":  "D",
+                        "value":  "1965"
+                    },
+                    {
+                        "row":  171,
+                        "col":  "E",
+                        "value":  "2014"
+                    },
+                    {
+                        "row":  171,
+                        "col":  "F",
+                        "value":  "Ciudad de México, México"
+                    },
+                    {
+                        "row":  171,
+                        "col":  "AQ",
+                        "value":  "Poeta"
+                    },
+                    {
+                        "row":  171,
+                        "col":  "AR",
+                        "value":  "Editor"
+                    },
+                    {
+                        "row":  171,
+                        "col":  "AS",
+                        "value":  "Ensayista"
+                    },
+                    {
+                        "row":  171,
+                        "col":  "AT",
+                        "value":  "Poesía mexicana contemporánea; crítica literaria; edición independiente"
+                    },
+                    {
+                        "row":  171,
+                        "col":  "AU",
+                        "value":  "https://www.milenio.com/cultura/lamentan-muerte-poeta-mexicano-marco-fonz"
+                    },
+                    {
+                        "row":  171,
+                        "col":  "AV",
+                        "value":  "https://circulodepoesia.com/2013/04/carlos-edmundo-de-ory-segun-marco-fonz/"
+                    },
+                    {
+                        "row":  171,
+                        "col":  "AW",
+                        "value":  "https://dialnet.unirioja.es/descarga/articulo/7864042.pdf"
+                    },
+                    {
+                        "row":  171,
+                        "col":  "AY",
+                        "value":  "completado_lote_66"
+                    }
+                ]
+}

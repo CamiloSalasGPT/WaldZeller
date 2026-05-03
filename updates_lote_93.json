@@ -1,0 +1,49 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  438,
+                        "col":  "F",
+                        "value":  "Cuenca, España"
+                    },
+                    {
+                        "row":  438,
+                        "col":  "AQ",
+                        "value":  "Editor"
+                    },
+                    {
+                        "row":  438,
+                        "col":  "AR",
+                        "value":  "Poeta"
+                    },
+                    {
+                        "row":  438,
+                        "col":  "AS",
+                        "value":  "Artista"
+                    },
+                    {
+                        "row":  438,
+                        "col":  "AT",
+                        "value":  "Surrealismo contemporáneo, poema-objeto y edición independiente; fundador y director de Menú-Cuadernos de Poesía; colaboraciones con Cruzeiro Seixas y la red Granell"
+                    },
+                    {
+                        "row":  438,
+                        "col":  "AU",
+                        "value":  "https://www.fundacion-granell.gal/en/2008/11/14/en-surrealism-as-a-collective-phenomenon/"
+                    },
+                    {
+                        "row":  438,
+                        "col":  "AV",
+                        "value":  "https://www.enciendecuenca.com/2021/09/22/tributo-al-surrealista-cruzeiro-seixas-en-la-sala-acua/"
+                    },
+                    {
+                        "row":  438,
+                        "col":  "AW",
+                        "value":  "https://ociocuenca.es/los-pilares-de-la-luz-de-rafael-canogar-en-la-fundacion-antonio-perez-de-cuenca/"
+                    },
+                    {
+                        "row":  438,
+                        "col":  "AY",
+                        "value":  "completado_lote_93"
+                    }
+                ]
+}

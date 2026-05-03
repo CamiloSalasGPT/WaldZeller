@@ -1,0 +1,54 @@
+{
+    "updates":  [
+                    {
+                        "row":  374,
+                        "col":  "D",
+                        "value":  "2001"
+                    },
+                    {
+                        "row":  374,
+                        "col":  "E",
+                        "value":  "2015"
+                    },
+                    {
+                        "row":  374,
+                        "col":  "F",
+                        "value":  "Hamburgo Velho, Novo Hamburgo, Rio Grande do Sul, Brazil"
+                    },
+                    {
+                        "row":  374,
+                        "col":  "AQ",
+                        "value":  "Libreria"
+                    },
+                    {
+                        "row":  374,
+                        "col":  "AR",
+                        "value":  "Punto de venta editorial"
+                    },
+                    {
+                        "row":  374,
+                        "col":  "AS",
+                        "value":  "Emprendimiento cultural"
+                    },
+                    {
+                        "row":  374,
+                        "col":  "AT",
+                        "value":  "Nombre comercial de Wilson Pacheco en Novo Hamburgo; registro publico como libreria y punto de venta de impresos, activo desde 2001 y dado de baja en 2015"
+                    },
+                    {
+                        "row":  374,
+                        "col":  "AU",
+                        "value":  "https://listaamarela.com.br/rs-novo-hamburgo/livrarias/praxis-netcom"
+                    },
+                    {
+                        "row":  374,
+                        "col":  "AV",
+                        "value":  "https://brfirmas.org/Wilson%2BPacheco-5160845"
+                    },
+                    {
+                        "row":  374,
+                        "col":  "AY",
+                        "value":  "completado_lote_112"
+                    }
+                ]
+}

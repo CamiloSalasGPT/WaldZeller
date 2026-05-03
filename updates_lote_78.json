@@ -1,0 +1,49 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  338,
+                        "col":  "F",
+                        "value":  "Chile / México"
+                    },
+                    {
+                        "row":  338,
+                        "col":  "AQ",
+                        "value":  "Urbanista"
+                    },
+                    {
+                        "row":  338,
+                        "col":  "AR",
+                        "value":  "Investigador"
+                    },
+                    {
+                        "row":  338,
+                        "col":  "AS",
+                        "value":  "Académico"
+                    },
+                    {
+                        "row":  338,
+                        "col":  "AT",
+                        "value":  "Urbanización, sistema de ciudades, política habitacional y renovación urbana en Chile y México"
+                    },
+                    {
+                        "row":  338,
+                        "col":  "AU",
+                        "value":  "https://estudiosdemograficosyurbanos.colmex.mx/index.php/edu/article/view/143"
+                    },
+                    {
+                        "row":  338,
+                        "col":  "AV",
+                        "value":  "https://www.eure.cl/index.php/eure/article/view/813"
+                    },
+                    {
+                        "row":  338,
+                        "col":  "AW",
+                        "value":  "https://www.eure.cl/index.php/eure/article/view/953"
+                    },
+                    {
+                        "row":  338,
+                        "col":  "AY",
+                        "value":  "completado_lote_78"
+                    }
+                ]
+}

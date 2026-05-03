@@ -1,0 +1,94 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  41,
+                        "col":  "F",
+                        "value":  "Chile"
+                    },
+                    {
+                        "row":  41,
+                        "col":  "AQ",
+                        "value":  "Médico"
+                    },
+                    {
+                        "row":  41,
+                        "col":  "AR",
+                        "value":  "Bioeticista"
+                    },
+                    {
+                        "row":  41,
+                        "col":  "AS",
+                        "value":  "Académico"
+                    },
+                    {
+                        "row":  41,
+                        "col":  "AT",
+                        "value":  "Medicina interna y cardiología; bioética clínica; comunicación médico-paciente y ética del cuidado"
+                    },
+                    {
+                        "row":  41,
+                        "col":  "AU",
+                        "value":  "https://ucampus.uchile.cl/m/medicina_catalogo/?depto=12130000\u0026semestre=20151"
+                    },
+                    {
+                        "row":  41,
+                        "col":  "AV",
+                        "value":  "https://www.elmostrador.cl/noticias/opinion/2015/12/07/la-campana-del-terror-en-contra-de-la-ley-ricarte-soto/"
+                    },
+                    {
+                        "row":  41,
+                        "col":  "AW",
+                        "value":  "https://www.scielo.cl/scielo.php?pid=S0034-98872000000300007\u0026script=sci_arttext"
+                    },
+                    {
+                        "row":  41,
+                        "col":  "AY",
+                        "value":  "completado_lote_75"
+                    },
+                    {
+                        "row":  42,
+                        "col":  "F",
+                        "value":  "Chile"
+                    },
+                    {
+                        "row":  42,
+                        "col":  "AQ",
+                        "value":  "Médico"
+                    },
+                    {
+                        "row":  42,
+                        "col":  "AR",
+                        "value":  "Bioeticista"
+                    },
+                    {
+                        "row":  42,
+                        "col":  "AS",
+                        "value":  "Académico"
+                    },
+                    {
+                        "row":  42,
+                        "col":  "AT",
+                        "value":  "Medicina interna y cardiología; bioética clínica; comunicación médico-paciente y ética del cuidado"
+                    },
+                    {
+                        "row":  42,
+                        "col":  "AU",
+                        "value":  "https://ucampus.uchile.cl/m/medicina_catalogo/?depto=12130000\u0026semestre=20151"
+                    },
+                    {
+                        "row":  42,
+                        "col":  "AV",
+                        "value":  "https://www.elmostrador.cl/noticias/opinion/2015/12/07/la-campana-del-terror-en-contra-de-la-ley-ricarte-soto/"
+                    },
+                    {
+                        "row":  42,
+                        "col":  "AW",
+                        "value":  "https://www.scielo.cl/scielo.php?pid=S0034-98872000000300007\u0026script=sci_arttext"
+                    },
+                    {
+                        "row":  42,
+                        "col":  "AY",
+                        "value":  "completado_lote_75"
+                    }
+                ]
+}

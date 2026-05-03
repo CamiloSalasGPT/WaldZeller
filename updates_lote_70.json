@@ -1,0 +1,49 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  298,
+                        "col":  "F",
+                        "value":  "Toronto, Ontario, Canadá"
+                    },
+                    {
+                        "row":  298,
+                        "col":  "AQ",
+                        "value":  "Artista"
+                    },
+                    {
+                        "row":  298,
+                        "col":  "AR",
+                        "value":  "Docente de arte"
+                    },
+                    {
+                        "row":  298,
+                        "col":  "AS",
+                        "value":  "Diseñadora"
+                    },
+                    {
+                        "row":  298,
+                        "col":  "AT",
+                        "value":  "Artes visuales; docencia artística; miniaturas y diseño; joyería textil y cultura de viaje"
+                    },
+                    {
+                        "row":  298,
+                        "col":  "AU",
+                        "value":  "https://journeywoman.com/type-of-travel/solo-travel-for-women-50/an-art-professor-finds-her-muse-in-travel-sabbatical/"
+                    },
+                    {
+                        "row":  298,
+                        "col":  "AV",
+                        "value":  "https://pixels.com/profiles/brenda"
+                    },
+                    {
+                        "row":  298,
+                        "col":  "AW",
+                        "value":  "https://riseupfeministarchive.ca/events/international-womens-day"
+                    },
+                    {
+                        "row":  298,
+                        "col":  "AY",
+                        "value":  "completado_lote_70"
+                    }
+                ]
+}

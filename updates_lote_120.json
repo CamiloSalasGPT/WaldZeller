@@ -1,0 +1,49 @@
+{
+  "updates": [
+    {
+      "row": 153,
+      "col": "F",
+      "value": "Toronto, Ontario, Canada"
+    },
+    {
+      "row": 153,
+      "col": "AQ",
+      "value": "Boletin"
+    },
+    {
+      "row": 153,
+      "col": "AR",
+      "value": "Newsletter epistolar"
+    },
+    {
+      "row": 153,
+      "col": "AS",
+      "value": "Publicacion surrealista y familiar"
+    },
+    {
+      "row": 153,
+      "col": "AT",
+      "value": "Boletin producido en Toronto por Otto Zeller; la descripcion archivistica registra seis numeros posteriores a 1991 y la nota interna del expediente lo presenta como un panfleto para combatir la inercia epistolar familiar, con fotografias"
+    },
+    {
+      "row": 153,
+      "col": "AU",
+      "value": "https://tools.library.utoronto.ca/sites/default/public/finding_aids/hausner296b.pdf"
+    },
+    {
+      "row": 153,
+      "col": "AV",
+      "value": "https://discoverarchives.library.utoronto.ca/index.php/zeller-ludwig"
+    },
+    {
+      "row": 153,
+      "col": "AW",
+      "value": "https://www.ditchpoetry.com/biographies.html"
+    },
+    {
+      "row": 153,
+      "col": "AY",
+      "value": "completado_lote_120"
+    }
+  ]
+}

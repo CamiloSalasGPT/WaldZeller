@@ -1,0 +1,49 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  365,
+                        "col":  "F",
+                        "value":  "Bucarest, Rumania / París, Francia"
+                    },
+                    {
+                        "row":  365,
+                        "col":  "AQ",
+                        "value":  "Pintor surrealista"
+                    },
+                    {
+                        "row":  365,
+                        "col":  "AR",
+                        "value":  "Historiadora del arte"
+                    },
+                    {
+                        "row":  365,
+                        "col":  "AS",
+                        "value":  "Custodia del legado artístico"
+                    },
+                    {
+                        "row":  365,
+                        "col":  "AT",
+                        "value":  "Pareja vinculada al surrealismo europeo: Jules Perahim, pintor y litógrafo de la vanguardia rumana, y Marina Vanci-Perahim, historiadora del arte y responsable de su legado"
+                    },
+                    {
+                        "row":  365,
+                        "col":  "AU",
+                        "value":  "https://www.europeana.eu/exhibitions/from-dada-to-surrealism/younger-generation"
+                    },
+                    {
+                        "row":  365,
+                        "col":  "AV",
+                        "value":  "https://arhitectura-1906.ro/en/2015/01/perahim-wild-parade/"
+                    },
+                    {
+                        "row":  365,
+                        "col":  "AW",
+                        "value":  "https://fr.wikipedia.org/wiki/Jules_Perahim"
+                    },
+                    {
+                        "row":  365,
+                        "col":  "AY",
+                        "value":  "completado_lote_92"
+                    }
+                ]
+}

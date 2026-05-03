@@ -1,0 +1,49 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  305,
+                        "col":  "F",
+                        "value":  "Chile"
+                    },
+                    {
+                        "row":  305,
+                        "col":  "AQ",
+                        "value":  "Periodista"
+                    },
+                    {
+                        "row":  305,
+                        "col":  "AR",
+                        "value":  "Escritor"
+                    },
+                    {
+                        "row":  305,
+                        "col":  "AS",
+                        "value":  "Editor"
+                    },
+                    {
+                        "row":  305,
+                        "col":  "AT",
+                        "value":  "Periodismo cultural y político; edición independiente; surrealismo chileno y rescate editorial de Mandrágora"
+                    },
+                    {
+                        "row":  305,
+                        "col":  "AU",
+                        "value":  "https://laprensaaustral.cl/2022/11/20/periodista-y-escritor-marcelo-mendoza-destaca-boom-de-las-editoriales-independientes-en-chile/"
+                    },
+                    {
+                        "row":  305,
+                        "col":  "AV",
+                        "value":  "https://www.duna.cl/programa/aire-fresco/2017/09/13/el-pensamiento-magico-de-chiloe/"
+                    },
+                    {
+                        "row":  305,
+                        "col":  "AW",
+                        "value":  "https://eldesconcierto.cl/2021/11/18/a-otra-cosa-mariposa-poemas-y-dibujos-de-marcelo-mendoza"
+                    },
+                    {
+                        "row":  305,
+                        "col":  "AY",
+                        "value":  "completado_lote_77"
+                    }
+                ]
+}

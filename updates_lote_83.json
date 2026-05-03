@@ -1,0 +1,54 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  272,
+                        "col":  "D",
+                        "value":  "1950"
+                    },
+                    {
+                        "row":  272,
+                        "col":  "F",
+                        "value":  "Victoria, Columbia Británica / Toronto, Ontario, Canadá"
+                    },
+                    {
+                        "row":  272,
+                        "col":  "AQ",
+                        "value":  "Jueza"
+                    },
+                    {
+                        "row":  272,
+                        "col":  "AR",
+                        "value":  "Abogada"
+                    },
+                    {
+                        "row":  272,
+                        "col":  "AS",
+                        "value":  "Albacea literaria"
+                    },
+                    {
+                        "row":  272,
+                        "col":  "AT",
+                        "value":  "Derecho civil y comercial en Ontario; historia jurídica chino-canadiense; resguardo de la obra y legado de Earle Birney"
+                    },
+                    {
+                        "row":  272,
+                        "col":  "AU",
+                        "value":  "https://www.lso.ca/ontario-s-legal-heritage/archives/online-resources-and-finding-aids/diversifying-the-bar-lawyers-make-history/biographies-diverse-community"
+                    },
+                    {
+                        "row":  272,
+                        "col":  "AV",
+                        "value":  "https://www.martindale.com/attorney/hon-wailan-low-1336823/"
+                    },
+                    {
+                        "row":  272,
+                        "col":  "AW",
+                        "value":  "https://canpoetry.library.utoronto.ca/birney/"
+                    },
+                    {
+                        "row":  272,
+                        "col":  "AY",
+                        "value":  "completado_lote_83"
+                    }
+                ]
+}

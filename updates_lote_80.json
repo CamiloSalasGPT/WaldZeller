@@ -1,0 +1,54 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  242,
+                        "col":  "D",
+                        "value":  "1971"
+                    },
+                    {
+                        "row":  242,
+                        "col":  "F",
+                        "value":  "Oaxaca, México"
+                    },
+                    {
+                        "row":  242,
+                        "col":  "AQ",
+                        "value":  "Artista visual"
+                    },
+                    {
+                        "row":  242,
+                        "col":  "AR",
+                        "value":  "Pintora"
+                    },
+                    {
+                        "row":  242,
+                        "col":  "AS",
+                        "value":  "Ceramista"
+                    },
+                    {
+                        "row":  242,
+                        "col":  "AT",
+                        "value":  "Pintura, cerámica y gráfica; paisajes compuestos y arquitecturas imaginarias; trabajo curatorial y participación en Arte Guenda"
+                    },
+                    {
+                        "row":  242,
+                        "col":  "AU",
+                        "value":  "https://galeriaivonnekennedy.com/about/"
+                    },
+                    {
+                        "row":  242,
+                        "col":  "AV",
+                        "value":  "https://www.mexconnect.com/articles/ivonne-kennedy/"
+                    },
+                    {
+                        "row":  242,
+                        "col":  "AW",
+                        "value":  "https://www.milenio.com/cultura/importante-reforzar-arte-mujeres-ivonne-kennedy"
+                    },
+                    {
+                        "row":  242,
+                        "col":  "AY",
+                        "value":  "completado_lote_80"
+                    }
+                ]
+}

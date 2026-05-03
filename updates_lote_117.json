@@ -1,0 +1,59 @@
+{
+  "updates": [
+    {
+      "row": 177,
+      "col": "AQ",
+      "value": "Escritor"
+    },
+    {
+      "row": 177,
+      "col": "AR",
+      "value": "Critico de arte"
+    },
+    {
+      "row": 177,
+      "col": "AS",
+      "value": "Pedagogo"
+    },
+    {
+      "row": 177,
+      "col": "AT",
+      "value": "Ensayista frances vinculado al entorno surrealista de PHASES y arTitudes; publico textos de critica de arte sobre Henri Maccheroni y tambien obras de pedagogia estetica y gramatica funcional escolar"
+    },
+    {
+      "row": 177,
+      "col": "AU",
+      "value": "https://henrimaccheroni.com/au-coeur-des-possibles-convergences/"
+    },
+    {
+      "row": 177,
+      "col": "AV",
+      "value": "https://mouvementphases.fr/revue-phases-2-nouvelle-serie/"
+    },
+    {
+      "row": 177,
+      "col": "AW",
+      "value": "https://ci.nii.ac.jp/ncid/BA21622840"
+    },
+    {
+      "row": 177,
+      "col": "AY",
+      "value": "completado_lote_117"
+    },
+    {
+      "row": 462,
+      "col": "F",
+      "value": "Sao Paulo, Brasil"
+    },
+    {
+      "row": 462,
+      "col": "AT",
+      "value": "Artista surrealista vinculado al Grupo DeCollage en Sao Paulo; desarrollo trabajo en poesia y collage, participo en muestras internacionales del movimiento y en publicaciones colectivas del grupo"
+    },
+    {
+      "row": 462,
+      "col": "AY",
+      "value": "completado_lote_117"
+    }
+  ]
+}

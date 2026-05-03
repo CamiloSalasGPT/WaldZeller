@@ -1,0 +1,114 @@
+{
+    "updates":  [
+                    {
+                        "row":  270,
+                        "col":  "D",
+                        "value":  "1918"
+                    },
+                    {
+                        "row":  270,
+                        "col":  "E",
+                        "value":  "2012"
+                    },
+                    {
+                        "row":  270,
+                        "col":  "F",
+                        "value":  "Valparaiso / Santiago, Chile"
+                    },
+                    {
+                        "row":  270,
+                        "col":  "AQ",
+                        "value":  "Traductora"
+                    },
+                    {
+                        "row":  270,
+                        "col":  "AR",
+                        "value":  "Interprete"
+                    },
+                    {
+                        "row":  270,
+                        "col":  "AS",
+                        "value":  "Critica literaria"
+                    },
+                    {
+                        "row":  270,
+                        "col":  "AT",
+                        "value":  "Traduccion literaria y mediacion cultural en Chile; trabajo para Zig-Zag y organismos del Estado; textos criticos sobre narrativa chilena y labor protocolar"
+                    },
+                    {
+                        "row":  270,
+                        "col":  "AU",
+                        "value":  "https://www.aieti.eu/enti/chile_SPA/entrada.html"
+                    },
+                    {
+                        "row":  270,
+                        "col":  "AV",
+                        "value":  "https://cotich.wordpress.com/category/traduccion/"
+                    },
+                    {
+                        "row":  270,
+                        "col":  "AW",
+                        "value":  "https://www.bibliotecanacionaldigital.gob.cl/bnd/628/w3-propertyvalue-1233651.html"
+                    },
+                    {
+                        "row":  270,
+                        "col":  "AY",
+                        "value":  "completado_lote_101"
+                    },
+                    {
+                        "row":  271,
+                        "col":  "D",
+                        "value":  "1918"
+                    },
+                    {
+                        "row":  271,
+                        "col":  "E",
+                        "value":  "2012"
+                    },
+                    {
+                        "row":  271,
+                        "col":  "F",
+                        "value":  "Valparaiso / Santiago, Chile"
+                    },
+                    {
+                        "row":  271,
+                        "col":  "AQ",
+                        "value":  "Traductora"
+                    },
+                    {
+                        "row":  271,
+                        "col":  "AR",
+                        "value":  "Interprete"
+                    },
+                    {
+                        "row":  271,
+                        "col":  "AS",
+                        "value":  "Critica literaria"
+                    },
+                    {
+                        "row":  271,
+                        "col":  "AT",
+                        "value":  "Traduccion literaria y mediacion cultural en Chile; trabajo para Zig-Zag y organismos del Estado; textos criticos sobre narrativa chilena y labor protocolar"
+                    },
+                    {
+                        "row":  271,
+                        "col":  "AU",
+                        "value":  "https://www.aieti.eu/enti/chile_SPA/entrada.html"
+                    },
+                    {
+                        "row":  271,
+                        "col":  "AV",
+                        "value":  "https://cotich.wordpress.com/category/traduccion/"
+                    },
+                    {
+                        "row":  271,
+                        "col":  "AW",
+                        "value":  "https://www.bibliotecanacionaldigital.gob.cl/bnd/628/w3-propertyvalue-1233651.html"
+                    },
+                    {
+                        "row":  271,
+                        "col":  "AY",
+                        "value":  "completado_lote_101"
+                    }
+                ]
+}

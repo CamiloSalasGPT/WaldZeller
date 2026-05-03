@@ -1,0 +1,54 @@
+{
+    "updates":  [
+                    {
+                        "row":  268,
+                        "col":  "D",
+                        "value":  "1955"
+                    },
+                    {
+                        "row":  268,
+                        "col":  "F",
+                        "value":  "Santiago, Chile / Lima, Peru / Toronto, Canada"
+                    },
+                    {
+                        "row":  268,
+                        "col":  "AQ",
+                        "value":  "Grabador"
+                    },
+                    {
+                        "row":  268,
+                        "col":  "AR",
+                        "value":  "Pintor y collagista"
+                    },
+                    {
+                        "row":  268,
+                        "col":  "AS",
+                        "value":  "Profesor de arte"
+                    },
+                    {
+                        "row":  268,
+                        "col":  "AT",
+                        "value":  "Grabado, collage e ilustracion vinculados a la poesia peruana; miembro de Taller 72; dialogos visuales con Ricardo Silva-Santisteban, Carlos Lopez Degregori y Eduardo Chirinos"
+                    },
+                    {
+                        "row":  268,
+                        "col":  "AU",
+                        "value":  "https://cedoc.sisbib.unmsm.edu.pe/public/pdf/revistas/cielo/1.28.pdf"
+                    },
+                    {
+                        "row":  268,
+                        "col":  "AV",
+                        "value":  "https://catalogue.nla.gov.au/catalog/1179926"
+                    },
+                    {
+                        "row":  268,
+                        "col":  "AW",
+                        "value":  "https://www.todostuslibros.com/libros/harmonices-mundi_978-84-96508-92-7"
+                    },
+                    {
+                        "row":  268,
+                        "col":  "AY",
+                        "value":  "completado_lote_100"
+                    }
+                ]
+}

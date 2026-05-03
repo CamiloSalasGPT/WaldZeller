@@ -1,0 +1,49 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  120,
+                        "col":  "F",
+                        "value":  "Toronto, Ontario, Canadá"
+                    },
+                    {
+                        "row":  120,
+                        "col":  "AQ",
+                        "value":  "Deportista"
+                    },
+                    {
+                        "row":  120,
+                        "col":  "AR",
+                        "value":  "Paracaidista"
+                    },
+                    {
+                        "row":  120,
+                        "col":  "AS",
+                        "value":  "Investigadora"
+                    },
+                    {
+                        "row":  120,
+                        "col":  "AT",
+                        "value":  "Paracaidismo deportivo de alto rendimiento; campeona mundial de precisión individual; investigación en salud y medioambiente en Downsview"
+                    },
+                    {
+                        "row":  120,
+                        "col":  "AU",
+                        "value":  "https://www.gg.ca/en/honours/recipients/146-14755"
+                    },
+                    {
+                        "row":  120,
+                        "col":  "AV",
+                        "value":  "https://www.cspa.ca/en/order-canada"
+                    },
+                    {
+                        "row":  120,
+                        "col":  "AW",
+                        "value":  "https://www.cspa.ca/fr/ordre-du-canada"
+                    },
+                    {
+                        "row":  120,
+                        "col":  "AY",
+                        "value":  "completado_lote_88"
+                    }
+                ]
+}

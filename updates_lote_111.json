@@ -1,0 +1,59 @@
+{
+    "updates":  [
+                    {
+                        "row":  423,
+                        "col":  "D",
+                        "value":  "1913"
+                    },
+                    {
+                        "row":  423,
+                        "col":  "E",
+                        "value":  "2009"
+                    },
+                    {
+                        "row":  423,
+                        "col":  "F",
+                        "value":  "Cockenzie, Scotland / Wisconsin, United States"
+                    },
+                    {
+                        "row":  423,
+                        "col":  "AQ",
+                        "value":  "Liquenologo"
+                    },
+                    {
+                        "row":  423,
+                        "col":  "AR",
+                        "value":  "Botanico"
+                    },
+                    {
+                        "row":  423,
+                        "col":  "AS",
+                        "value":  "Profesor"
+                    },
+                    {
+                        "row":  423,
+                        "col":  "AT",
+                        "value":  "Especialista en liquenes articos y norteamericanos; botanico de la University of Wisconsin y autor de monografias de referencia sobre Cladonia y macroliquenes del Artico"
+                    },
+                    {
+                        "row":  423,
+                        "col":  "AU",
+                        "value":  "https://www.ou.edu/cas/botany-micro/ben/ben405.html"
+                    },
+                    {
+                        "row":  423,
+                        "col":  "AV",
+                        "value":  "https://www.cambridge.org/core/journals/lichenologist/article/tribute-to-john-walter-thomson-19132009/95E894DB8AF10FF43A6C08E8EFE2EC78"
+                    },
+                    {
+                        "row":  423,
+                        "col":  "AW",
+                        "value":  "https://books.google.com/books/about/The_Lichen_Genus_Cladonia_in_North_Ameri.html?id=N9VOAQAAIAAJ"
+                    },
+                    {
+                        "row":  423,
+                        "col":  "AY",
+                        "value":  "completado_lote_111"
+                    }
+                ]
+}

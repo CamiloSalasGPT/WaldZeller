@@ -1,0 +1,44 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  75,
+                        "col":  "AQ",
+                        "value":  "Familiar"
+                    },
+                    {
+                        "row":  75,
+                        "col":  "AR",
+                        "value":  "Testigo de archivo"
+                    },
+                    {
+                        "row":  75,
+                        "col":  "AS",
+                        "value":  "Correspondiente"
+                    },
+                    {
+                        "row":  75,
+                        "col":  "AT",
+                        "value":  "Memoria familiar y archivo de Jorge Cáceres / Mandrágora"
+                    },
+                    {
+                        "row":  75,
+                        "col":  "AU",
+                        "value":  "https://www.mandragora.uchile.cl/critica/estudios/caceres/apartados.htm"
+                    },
+                    {
+                        "row":  75,
+                        "col":  "AV",
+                        "value":  "https://www.mnba.gob.cl/sites/www.mnba.gob.cl/files/images/articles-9423_archivo_01.pdf"
+                    },
+                    {
+                        "row":  75,
+                        "col":  "AW",
+                        "value":  ""
+                    },
+                    {
+                        "row":  75,
+                        "col":  "AY",
+                        "value":  "completado_lote_63"
+                    }
+                ]
+}

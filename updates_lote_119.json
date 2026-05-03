@@ -1,0 +1,54 @@
+{
+  "updates": [
+    {
+      "row": 112,
+      "col": "D",
+      "value": "2005"
+    },
+    {
+      "row": 112,
+      "col": "F",
+      "value": "Oaxaca de Juarez, Oaxaca, Mexico"
+    },
+    {
+      "row": 112,
+      "col": "AQ",
+      "value": "Colectivo ciudadano"
+    },
+    {
+      "row": 112,
+      "col": "AR",
+      "value": "Comite de defensa patrimonial"
+    },
+    {
+      "row": 112,
+      "col": "AS",
+      "value": "Activismo urbano y ambiental"
+    },
+    {
+      "row": 112,
+      "col": "AT",
+      "value": "Denominacion asociada a la movilizacion ciudadana contra la remodelacion del zocalo de Oaxaca en 2005; las fuentes periodisticas y academicas muestran variantes del nombre, pero coinciden en la defensa del arbolado, el patrimonio y la vigilancia del proyecto oficial"
+    },
+    {
+      "row": 112,
+      "col": "AU",
+      "value": "https://www.noroeste.com.mx/opinion/malecon-mazatlan/he-alli-la-pregunta-que-miles-y-miles-de-oaxaquenos-y-turistas-internacionales-y-nacionales-nos-hacemos-respecto-a-la-remodelacion-del-centro-histori-BUOP2892"
+    },
+    {
+      "row": 112,
+      "col": "AV",
+      "value": "https://ru.dgb.unam.mx/items/db7d44b8-d4bc-446d-adea-2762a7d8ae7b"
+    },
+    {
+      "row": 112,
+      "col": "AW",
+      "value": "https://www.jornada.com.mx/2005/07/07/index.php?article=036n1est&section=estados"
+    },
+    {
+      "row": 112,
+      "col": "AY",
+      "value": "completado_lote_119"
+    }
+  ]
+}

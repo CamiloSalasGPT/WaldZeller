@@ -1,0 +1,49 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  168,
+                        "col":  "F",
+                        "value":  "Lunenburg, Nueva Escocia, Canadá / Teotitlán del Valle, Oaxaca, México"
+                    },
+                    {
+                        "row":  168,
+                        "col":  "AQ",
+                        "value":  "Artista"
+                    },
+                    {
+                        "row":  168,
+                        "col":  "AR",
+                        "value":  "Escultora"
+                    },
+                    {
+                        "row":  168,
+                        "col":  "AS",
+                        "value":  "Codirectora de galería"
+                    },
+                    {
+                        "row":  168,
+                        "col":  "AT",
+                        "value":  "Escultura pública pintada; galería de arte contemporáneo; circulación artística entre Canadá, México y Estados Unidos"
+                    },
+                    {
+                        "row":  168,
+                        "col":  "AU",
+                        "value":  "https://hfcontemporary.com/"
+                    },
+                    {
+                        "row":  168,
+                        "col":  "AV",
+                        "value":  "https://www.discoverlbts.com/laura-fisher-hucks-lbts-public-art-recognized-in-coda-magazine/"
+                    },
+                    {
+                        "row":  168,
+                        "col":  "AW",
+                        "value":  "https://amaa-eng.com/blog/projects/coral-suite-sculptures/"
+                    },
+                    {
+                        "row":  168,
+                        "col":  "AY",
+                        "value":  "completado_lote_73"
+                    }
+                ]
+}

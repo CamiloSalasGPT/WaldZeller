@@ -1,0 +1,49 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  89,
+                        "col":  "F",
+                        "value":  "Puerto Rico / Seattle, Estados Unidos"
+                    },
+                    {
+                        "row":  89,
+                        "col":  "AQ",
+                        "value":  "Escritora"
+                    },
+                    {
+                        "row":  89,
+                        "col":  "AR",
+                        "value":  "Dramaturga"
+                    },
+                    {
+                        "row":  89,
+                        "col":  "AS",
+                        "value":  "Poeta"
+                    },
+                    {
+                        "row":  89,
+                        "col":  "AT",
+                        "value":  "Ficción, poesía y dramaturgia puertorriqueño-estadounidense; teatro latino y trabajo radiofónico en Seattle"
+                    },
+                    {
+                        "row":  89,
+                        "col":  "AU",
+                        "value":  "https://www.acentosreview.com/november2015/carmen-carrion.html"
+                    },
+                    {
+                        "row":  89,
+                        "col":  "AV",
+                        "value":  "https://www.jackstraw.org/program/artist-support-program/1998-artist-support-program/"
+                    },
+                    {
+                        "row":  89,
+                        "col":  "AW",
+                        "value":  "https://www.seattlepi.com/ae/books/article/Readings-and-signings-1083371.php"
+                    },
+                    {
+                        "row":  89,
+                        "col":  "AY",
+                        "value":  "completado_lote_76"
+                    }
+                ]
+}

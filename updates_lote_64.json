@@ -1,0 +1,44 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  63,
+                        "col":  "AQ",
+                        "value":  "Investigadora"
+                    },
+                    {
+                        "row":  63,
+                        "col":  "AR",
+                        "value":  "Académica"
+                    },
+                    {
+                        "row":  63,
+                        "col":  "AS",
+                        "value":  "Ensayista"
+                    },
+                    {
+                        "row":  63,
+                        "col":  "AT",
+                        "value":  "Surrealismo hispánico; grupo Mandrágora; crítica literaria y colaboraciones en Revista Derrame"
+                    },
+                    {
+                        "row":  63,
+                        "col":  "AU",
+                        "value":  "https://portalciencia.ull.es/documentos/5e3170302999523690ffdfbd"
+                    },
+                    {
+                        "row":  63,
+                        "col":  "AV",
+                        "value":  "https://riull.ull.es/xmlui/handle/915/97?show=full"
+                    },
+                    {
+                        "row":  63,
+                        "col":  "AW",
+                        "value":  "https://www.memoriachilena.gob.cl/archivos2/pdfs/MC0050732.pdf"
+                    },
+                    {
+                        "row":  63,
+                        "col":  "AY",
+                        "value":  "completado_lote_64"
+                    }
+                ]
+}

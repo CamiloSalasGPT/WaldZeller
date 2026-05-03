@@ -1,0 +1,49 @@
+{
+    "updates":  [
+                    {
+                        "row":  144,
+                        "col":  "F",
+                        "value":  "Yellowknife, Northwest Territories / Edmonton, Alberta, Canada"
+                    },
+                    {
+                        "row":  144,
+                        "col":  "AQ",
+                        "value":  "Coleccionista de arte"
+                    },
+                    {
+                        "row":  144,
+                        "col":  "AR",
+                        "value":  "Abogado"
+                    },
+                    {
+                        "row":  144,
+                        "col":  "AS",
+                        "value":  "Donante cultural"
+                    },
+                    {
+                        "row":  144,
+                        "col":  "AT",
+                        "value":  "Probable correspondencia con Thomas Druyan; coleccionismo de arte indigena contemporaneo; Kampelmacher Memorial Collection; apoyo educativo y museistico"
+                    },
+                    {
+                        "row":  144,
+                        "col":  "AU",
+                        "value":  "https://mackenzie.art/1000-works-of-contemporary-indigenous-and-inuit-art-gifted-to-mackenzie-art-gallery/"
+                    },
+                    {
+                        "row":  144,
+                        "col":  "AV",
+                        "value":  "https://canadianart.ca/news/1000-indigenous-artworks-given-to-reginas-mackenzie-gallery/"
+                    },
+                    {
+                        "row":  144,
+                        "col":  "AW",
+                        "value":  "https://mackenzie.art/exhibition/across-the-turtles-back-the-kampelmacher-memorial-collection-of-indigenous-art/"
+                    },
+                    {
+                        "row":  144,
+                        "col":  "AY",
+                        "value":  "completado_lote_99"
+                    }
+                ]
+}

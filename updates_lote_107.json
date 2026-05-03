@@ -1,0 +1,54 @@
+{
+    "updates":  [
+                    {
+                        "row":  60,
+                        "col":  "D",
+                        "value":  "1953"
+                    },
+                    {
+                        "row":  60,
+                        "col":  "F",
+                        "value":  "Ciudad de Mexico, Mexico"
+                    },
+                    {
+                        "row":  60,
+                        "col":  "AQ",
+                        "value":  "Fotografo"
+                    },
+                    {
+                        "row":  60,
+                        "col":  "AR",
+                        "value":  "Artista visual"
+                    },
+                    {
+                        "row":  60,
+                        "col":  "AS",
+                        "value":  "Autor"
+                    },
+                    {
+                        "row":  60,
+                        "col":  "AT",
+                        "value":  "Fotografia documental y de expresion personal; series sobre anatomia, comercio urbano y cultura popular, con trayectoria expositiva y editorial entre Mexico y Espana"
+                    },
+                    {
+                        "row":  60,
+                        "col":  "AU",
+                        "value":  "https://mediateca.inah.gob.mx/repositorio/islandora/object/fotografia%3A405438"
+                    },
+                    {
+                        "row":  60,
+                        "col":  "AV",
+                        "value":  "https://emuseum.mfah.org/objects/14382/el-ojo-visceral-the-viseral-eye"
+                    },
+                    {
+                        "row":  60,
+                        "col":  "AW",
+                        "value":  "https://traficantes.net/libros/memorias-vivas"
+                    },
+                    {
+                        "row":  60,
+                        "col":  "AY",
+                        "value":  "completado_lote_107"
+                    }
+                ]
+}

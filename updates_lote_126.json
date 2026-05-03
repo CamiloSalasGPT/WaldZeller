@@ -1,0 +1,59 @@
+{
+  "updates": [
+    {
+      "row": 455,
+      "col": "D",
+      "value": "1952-01-01"
+    },
+    {
+      "row": 455,
+      "col": "E",
+      "value": "2005-10-07"
+    },
+    {
+      "row": 455,
+      "col": "F",
+      "value": "Elkford, British Columbia, Canada"
+    },
+    {
+      "row": 455,
+      "col": "AQ",
+      "value": "Ensayista"
+    },
+    {
+      "row": 455,
+      "col": "AR",
+      "value": "Autora de no ficcion"
+    },
+    {
+      "row": 455,
+      "col": "AS",
+      "value": "Referente ecologica y cultural en ambito familiar"
+    },
+    {
+      "row": 455,
+      "col": "AT",
+      "value": "Identificacion inferida razonablemente a partir del apellido de soltera Yule y el conyuge Richard Whitford consignados en la nota interna; aparece como autora del ensayo 'Barbie Always Has Been A Political Thing' y en una tesis canadiense se la recuerda por su influencia ecologica y su vida familiar en Elkford, British Columbia"
+    },
+    {
+      "row": 455,
+      "col": "AU",
+      "value": "https://www.collectionscanada.gc.ca/obj/thesescanada/vol2/BVAU/TC-BVAU-45391.pdf"
+    },
+    {
+      "row": 455,
+      "col": "AV",
+      "value": "https://zoelovesdraco.wordpress.com/2012/09/06/barbie-always-has-been-a-political-thing/"
+    },
+    {
+      "row": 455,
+      "col": "AW",
+      "value": "https://www.telephoneinverse.com/directory/lookup-250-865"
+    },
+    {
+      "row": 455,
+      "col": "AY",
+      "value": "completado_lote_126"
+    }
+  ]
+}

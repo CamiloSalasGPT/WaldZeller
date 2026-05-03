@@ -1,0 +1,49 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  419,
+                        "col":  "F",
+                        "value":  "Québec, Canadá"
+                    },
+                    {
+                        "row":  419,
+                        "col":  "AQ",
+                        "value":  "Docente"
+                    },
+                    {
+                        "row":  419,
+                        "col":  "AR",
+                        "value":  "Gestor de eventos"
+                    },
+                    {
+                        "row":  419,
+                        "col":  "AS",
+                        "value":  "Organizador cultural"
+                    },
+                    {
+                        "row":  419,
+                        "col":  "AT",
+                        "value":  "Intervención en ocio, cultura y turismo; organización de eventos recreoturísticos; producción del festival Octenbulle"
+                    },
+                    {
+                        "row":  419,
+                        "col":  "AU",
+                        "value":  "https://www.cegepsl.qc.ca/equipe/dominic-tetrault/"
+                    },
+                    {
+                        "row":  419,
+                        "col":  "AV",
+                        "value":  "https://baronmag.com/2021/08/les-fondateurs-du-festival-octenbulle-de-mascouche/"
+                    },
+                    {
+                        "row":  419,
+                        "col":  "AW",
+                        "value":  "https://octenbulle.com/exposants/"
+                    },
+                    {
+                        "row":  419,
+                        "col":  "AY",
+                        "value":  "completado_lote_84"
+                    }
+                ]
+}

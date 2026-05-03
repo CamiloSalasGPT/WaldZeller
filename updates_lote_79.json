@@ -1,0 +1,59 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  121,
+                        "col":  "D",
+                        "value":  "1938"
+                    },
+                    {
+                        "row":  121,
+                        "col":  "E",
+                        "value":  "2025"
+                    },
+                    {
+                        "row":  121,
+                        "col":  "F",
+                        "value":  "Concepción / Pirque, Chile; Barcelona, España"
+                    },
+                    {
+                        "row":  121,
+                        "col":  "AQ",
+                        "value":  "Artista visual"
+                    },
+                    {
+                        "row":  121,
+                        "col":  "AR",
+                        "value":  "Escultora"
+                    },
+                    {
+                        "row":  121,
+                        "col":  "AS",
+                        "value":  "Dibujante"
+                    },
+                    {
+                        "row":  121,
+                        "col":  "AT",
+                        "value":  "Escultura experimental y dibujo; materiales no tradicionales; ilustración editorial y docencia artística entre Chile y España"
+                    },
+                    {
+                        "row":  121,
+                        "col":  "AU",
+                        "value":  "https://www.mnba.gob.cl/talleres-de-artistas/valentina-cruz"
+                    },
+                    {
+                        "row":  121,
+                        "col":  "AV",
+                        "value":  "https://www.artistasvisualeschilenos.cl/658/w3-article-40469.html"
+                    },
+                    {
+                        "row":  121,
+                        "col":  "AW",
+                        "value":  "https://mac.uchile.cl/obras/la-espera/"
+                    },
+                    {
+                        "row":  121,
+                        "col":  "AY",
+                        "value":  "completado_lote_79"
+                    }
+                ]
+}

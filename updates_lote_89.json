@@ -1,0 +1,49 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  383,
+                        "col":  "F",
+                        "value":  "Québec, Canadá"
+                    },
+                    {
+                        "row":  383,
+                        "col":  "AQ",
+                        "value":  "Crítico de arte"
+                    },
+                    {
+                        "row":  383,
+                        "col":  "AR",
+                        "value":  "Ensayista"
+                    },
+                    {
+                        "row":  383,
+                        "col":  "AS",
+                        "value":  "Colaborador editorial"
+                    },
+                    {
+                        "row":  383,
+                        "col":  "AT",
+                        "value":  "Crítica de arte contemporáneo y surrealismo; colaboraciones en Vie des arts; atención a Michael Snow, Pellan y surrealismo lusitano"
+                    },
+                    {
+                        "row":  383,
+                        "col":  "AU",
+                        "value":  "https://www.erudit.org/fr/revues/va/1975-v20-n80-va1186399/"
+                    },
+                    {
+                        "row":  383,
+                        "col":  "AV",
+                        "value":  "https://www.erudit.org/fr/revues/va/1984-v28-n114-va1170291/"
+                    },
+                    {
+                        "row":  383,
+                        "col":  "AW",
+                        "value":  "https://www.erudit.org/fr/revues/va/1986-v31-n123-va1161913/"
+                    },
+                    {
+                        "row":  383,
+                        "col":  "AY",
+                        "value":  "completado_lote_89"
+                    }
+                ]
+}

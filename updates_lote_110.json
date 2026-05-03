@@ -1,0 +1,54 @@
+{
+    "updates":  [
+                    {
+                        "row":  393,
+                        "col":  "D",
+                        "value":  "1961"
+                    },
+                    {
+                        "row":  393,
+                        "col":  "F",
+                        "value":  "Santiago, Chile"
+                    },
+                    {
+                        "row":  393,
+                        "col":  "AQ",
+                        "value":  "Artista visual"
+                    },
+                    {
+                        "row":  393,
+                        "col":  "AR",
+                        "value":  "Poeta"
+                    },
+                    {
+                        "row":  393,
+                        "col":  "AS",
+                        "value":  "Ensayista"
+                    },
+                    {
+                        "row":  393,
+                        "col":  "AT",
+                        "value":  "Surrealismo chileno contemporaneo; pintura, poesia, ensayo y agitacion cultural, con participacion en Escaner Cultural y exposiciones internacionales"
+                    },
+                    {
+                        "row":  393,
+                        "col":  "AU",
+                        "value":  "https://mitchellpluto.com/2022/01/20/paths-of-light-and-shadows-of-circles-visions-and-poems-enrique-de-santiago/"
+                    },
+                    {
+                        "row":  393,
+                        "col":  "AV",
+                        "value":  "https://www.fundacion-granell.gal/en/2025/07/05/na-mirada-dos-espellos/"
+                    },
+                    {
+                        "row":  393,
+                        "col":  "AW",
+                        "value":  "https://www.revistaaltazor.cl/enrique-de-santiago-2/"
+                    },
+                    {
+                        "row":  393,
+                        "col":  "AY",
+                        "value":  "completado_lote_110"
+                    }
+                ]
+}

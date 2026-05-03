@@ -1,0 +1,54 @@
+{
+    "updates":  [
+                    {
+                        "row":  353,
+                        "col":  "D",
+                        "value":  "1932"
+                    },
+                    {
+                        "row":  353,
+                        "col":  "F",
+                        "value":  "Cauquenes / Olmue / Aysen, Chile"
+                    },
+                    {
+                        "row":  353,
+                        "col":  "AQ",
+                        "value":  "Escritor"
+                    },
+                    {
+                        "row":  353,
+                        "col":  "AR",
+                        "value":  "Ensayista"
+                    },
+                    {
+                        "row":  353,
+                        "col":  "AS",
+                        "value":  "Poeta"
+                    },
+                    {
+                        "row":  353,
+                        "col":  "AT",
+                        "value":  "Poesia, ensayo y narrativa; trabajo sobre Aysen y sobre surrealismo chileno, con estudios dedicados a Enrique Gomez-Correa, Jorge Teillier y Ludwig Zeller"
+                    },
+                    {
+                        "row":  353,
+                        "col":  "AU",
+                        "value":  "https://www.escritores.cl/escritores/ortega/index.php"
+                    },
+                    {
+                        "row":  353,
+                        "col":  "AV",
+                        "value":  "https://www.museoregionalaysen.gob.cl/noticias/patagonia-desnuda-libro-de-cuentos-inspirados-en-aysen-0"
+                    },
+                    {
+                        "row":  353,
+                        "col":  "AW",
+                        "value":  "https://www.escritores.org/biografias/21726-ortega-parada-hernan"
+                    },
+                    {
+                        "row":  353,
+                        "col":  "AY",
+                        "value":  "completado_lote_109"
+                    }
+                ]
+}

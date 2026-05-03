@@ -1,0 +1,53 @@
+{
+  "updates": [
+    { "row": 350, "col": "AQ", "value": "Abogado" },
+    { "row": 350, "col": "AR", "value": "Psicologo" },
+    { "row": 350, "col": "AT", "value": "Derechos de la ninez y bienestar infantil (EE.UU.)" },
+    { "row": 350, "col": "AU", "value": "https://www.unityhigh.org/board-of-directors/" },
+    { "row": 350, "col": "AV", "value": "https://youthlaw.org/news/can-antipsychotic-medications-foster-children-be-better-regulated" },
+    { "row": 350, "col": "AW", "value": "" },
+    { "row": 350, "col": "AY", "value": "completado_lote_37" },
+
+    { "row": 390, "col": "D", "value": "1953" },
+    { "row": 390, "col": "F", "value": "Ottawa" },
+    { "row": 390, "col": "AQ", "value": "Poeta" },
+    { "row": 390, "col": "AR", "value": "Cronista" },
+    { "row": 390, "col": "AT", "value": "Poesia chilena (Union Chica; tradicion larica)" },
+    { "row": 390, "col": "AU", "value": "https://cultura.fundacionneruda.org/2020/06/los-dioses-duermen-en-el-barranco-entrevista-a-alvaro-ruiz/" },
+    { "row": 390, "col": "AV", "value": "https://www.elmostrador.cl/cultura/2016/09/12/la-union-chica-y-la-cofradia-de-botones-negros-o-como-la-poesia-sobrevivio-en-dictadura/" },
+    { "row": 390, "col": "AW", "value": "" },
+    { "row": 390, "col": "AY", "value": "completado_lote_37" },
+
+    { "row": 398, "col": "AQ", "value": "Investigador" },
+    { "row": 398, "col": "AR", "value": "Cientista politico" },
+    { "row": 398, "col": "AT", "value": "Ciencia politica: positivismo en Mexico (Porfiriato)" },
+    { "row": 398, "col": "AU", "value": "https://digitalrepository.unm.edu/pols_etds/64/" },
+    { "row": 398, "col": "AV", "value": "https://digitalrepository.unm.edu/pols_etds/index.2.html" },
+    { "row": 398, "col": "AW", "value": "" },
+    { "row": 398, "col": "AY", "value": "completado_lote_37" },
+
+    { "row": 403, "col": "AQ", "value": "Pintora" },
+    { "row": 403, "col": "AR", "value": "Artista" },
+    { "row": 403, "col": "AT", "value": "Artes visuales: pintura y retrato (documental)" },
+    { "row": 403, "col": "AU", "value": "https://www.cclm.cl/cineteca-online/doble-retrato/" },
+    { "row": 403, "col": "AV", "value": "https://www.cclm.cl/cineteca-online/diario-inacabado/" },
+    { "row": 403, "col": "AW", "value": "" },
+    { "row": 403, "col": "AY", "value": "completado_lote_37" },
+
+    { "row": 411, "col": "AQ", "value": "Artista" },
+    { "row": 411, "col": "AR", "value": "Profesora" },
+    { "row": 411, "col": "AT", "value": "Arte multimedia / instalacion; fe y cultura" },
+    { "row": 411, "col": "AU", "value": "https://www.newswise.com/articles/book-on-kitsch-moral-persuasion-and-language-gender-and-religion-linguistics" },
+    { "row": 411, "col": "AV", "value": "https://www.artway.eu/artists/betty-spackman" },
+    { "row": 411, "col": "AW", "value": "" },
+    { "row": 411, "col": "AY", "value": "completado_lote_37" },
+
+    { "row": 463, "col": "AQ", "value": "Investigador" },
+    { "row": 463, "col": "AR", "value": "Autor" },
+    { "row": 463, "col": "AT", "value": "Refugiados, alfabetizacion y ESL en Canada" },
+    { "row": 463, "col": "AU", "value": "https://refuge.journals.yorku.ca/index.php/refuge/article/view/21499?articlesBySimilarityPage=33" },
+    { "row": 463, "col": "AV", "value": "https://refuge.journals.yorku.ca/index.php/refuge/article/view/21606?articlesBySimilarityPage=99" },
+    { "row": 463, "col": "AW", "value": "" },
+    { "row": 463, "col": "AY", "value": "completado_lote_37" }
+  ]
+}

@@ -1,0 +1,49 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  161,
+                        "col":  "F",
+                        "value":  "Vancouver, Columbia Británica, Canadá"
+                    },
+                    {
+                        "row":  161,
+                        "col":  "AQ",
+                        "value":  "Trabajadora social"
+                    },
+                    {
+                        "row":  161,
+                        "col":  "AR",
+                        "value":  "Enfermera"
+                    },
+                    {
+                        "row":  161,
+                        "col":  "AS",
+                        "value":  "Artista comunitaria"
+                    },
+                    {
+                        "row":  161,
+                        "col":  "AT",
+                        "value":  "Arte público fotográfico; práctica colaborativa; envejecimiento activo y expresión artística comunitaria en Vancouver"
+                    },
+                    {
+                        "row":  161,
+                        "col":  "AU",
+                        "value":  "https://vancouver.ca/files/cov/flats-arterial-community-panel-final-report.pdf"
+                    },
+                    {
+                        "row":  161,
+                        "col":  "AV",
+                        "value":  "https://vancouver.ca/parks-recreation-culture/collective-agency-project.aspx"
+                    },
+                    {
+                        "row":  161,
+                        "col":  "AW",
+                        "value":  "https://www.ecuad.ca/news/2022/seniors-art-photography-birthe-piontek"
+                    },
+                    {
+                        "row":  161,
+                        "col":  "AY",
+                        "value":  "completado_lote_74"
+                    }
+                ]
+}

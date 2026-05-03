@@ -1,0 +1,84 @@
+{
+  "updates": [
+    {
+      "row": 11,
+      "col": "AX",
+      "value": "Nota interna del catalogo: 'Revista Bolsa de Palabras'. No se encontro una fuente externa verificable para identificar a Yahir Alfonso en este ciclo."
+    },
+    {
+      "row": 11,
+      "col": "BA",
+      "value": "Resena provisional: el inventario solo permite afirmar que existe un registro nominal de Yahir Alfonso asociado a una pieza de un folio y a la referencia interna 'Revista Bolsa de Palabras'. Procedencia de los datos: titulo del registro (C11), nota interna del catalogo (AX11 original) y foliacion (W11). En este ciclo no se localizaron fuentes externas confiables que permitan confirmar profesion, ciudad o trayectoria. La posible relacion con una revista cultural es una inferencia de trabajo basada unicamente en la nota interna."
+    },
+    {
+      "row": 11,
+      "col": "AY",
+      "value": "resena_provisional_lote_131"
+    },
+    {
+      "row": 244,
+      "col": "AX",
+      "value": "Nota interna del catalogo: 'Jaguer, Simone; Ethuine, Anne; Galerie Dautzenberg'. Fuente externa de contexto: la biografia de Susana Wald documenta a Anne Ethuin, Edouard Jaguer y la Galerie Dautzenberg 76 dentro de la red Phases, pero no identifica de forma directa a Ann Kish."
+    },
+    {
+      "row": 244,
+      "col": "AU",
+      "value": "https://www.artistasvisualeschilenos.cl/658/w3-printer-100432.html"
+    },
+    {
+      "row": 244,
+      "col": "BA",
+      "value": "Resena provisional: Ann Kish aparece en el inventario en una pieza de un folio y se la vincula internamente con Simone Jaguer, Anne Ethuine/Ethuin y la Galerie Dautzenberg. Procedencia de los datos firmes: titulo del registro (C244), nota interna del catalogo (AX244 original) y foliacion (W244). Fuente externa de contexto: la biografia de Susana Wald en Artistas Visuales Chilenos / MNBA ubica a Anne Ethuin y Edouard Jaguer en la red Phases y documenta exposiciones en Galerie Dautzenberg 76, Bruselas, en 1978. Ese contexto ayuda a situar el entorno cultural de la nota, pero no basta para identificar con seguridad a Ann Kish."
+    },
+    {
+      "row": 244,
+      "col": "AY",
+      "value": "resena_provisional_lote_131"
+    },
+    {
+      "row": 336,
+      "col": "AX",
+      "value": "Nota interna del catalogo: 'Stepan; New York Univesity'. No se encontro una fuente externa verificable para Anna Nabaltian en este ciclo; la grafia 'New York Univesity' se conserva tal como aparece en el inventario."
+    },
+    {
+      "row": 336,
+      "col": "BA",
+      "value": "Resena provisional: Anna Nabaltian figura en el inventario en una pieza de un folio y la unica informacion asociada de manera firme es la nota interna 'Stepan; New York Univesity'. Procedencia de los datos: titulo del registro (C336), nota interna del catalogo (AX336 original) y foliacion (W336). En este ciclo no se localizaron fuentes externas confiables que permitan confirmar identidad, profesion o vinculo institucional. Cualquier relacion con New York University o con una persona llamada Stepan debe tratarse por ahora como pista archivistica no verificada."
+    },
+    {
+      "row": 336,
+      "col": "AY",
+      "value": "resena_provisional_lote_131"
+    },
+    {
+      "row": 454,
+      "col": "AX",
+      "value": "Nota interna del catalogo: 'Wheeler, Jean'. Las busquedas externas devolvieron demasiados homonimos de John Wheeler y no permitieron identificar con seguridad al corresponsal del archivo."
+    },
+    {
+      "row": 454,
+      "col": "BA",
+      "value": "Resena provisional: John Wheeler figura en el inventario en una pieza de un folio y la unica relacion nominal consignada es 'Wheeler, Jean'. Procedencia de los datos: titulo del registro (C454), nota interna del catalogo (AX454 original) y foliacion (W454). Las busquedas externas realizadas en este ciclo produjeron multiples homonimos sin coincidencia verificable con el expediente. Por ahora solo puede afirmarse una vinculacion archivistica con otro registro del apellido Wheeler; una relacion personal o familiar con Jean Wheeler sigue siendo una inferencia no confirmada."
+    },
+    {
+      "row": 454,
+      "col": "AY",
+      "value": "resena_provisional_lote_131"
+    },
+    {
+      "row": 460,
+      "col": "AX",
+      "value": "Nota interna del catalogo: 'Yoshimate, Yo'. Las busquedas externas solo devolvieron grafias cercanas y resultados ambiguos; no hubo identificacion verificable del personaje en este ciclo."
+    },
+    {
+      "row": 460,
+      "col": "BA",
+      "value": "Resena provisional: Sako Yoshimate aparece en el inventario en una pieza de un folio y la unica relacion nominal firme es la nota interna 'Yoshimate, Yo'. Procedencia de los datos: titulo del registro (C460), nota interna del catalogo (AX460 original) y foliacion (W460). Durante este ciclo se localizaron solo grafias cercanas del apellido en resultados externos ambiguos, insuficientes para establecer identidad, profesion o nacionalidad. Lo unico verificable por ahora es la existencia de un vinculo archivistico con otro apellido Yoshimate dentro del conjunto."
+    },
+    {
+      "row": 460,
+      "col": "AY",
+      "value": "resena_provisional_lote_131"
+    }
+  ]
+}

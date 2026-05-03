@@ -1,0 +1,49 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  157,
+                        "col":  "F",
+                        "value":  "México / Canadá"
+                    },
+                    {
+                        "row":  157,
+                        "col":  "AQ",
+                        "value":  "Poeta"
+                    },
+                    {
+                        "row":  157,
+                        "col":  "AR",
+                        "value":  "Diseñador gráfico"
+                    },
+                    {
+                        "row":  157,
+                        "col":  "AS",
+                        "value":  "Editor"
+                    },
+                    {
+                        "row":  157,
+                        "col":  "AT",
+                        "value":  "Poesía bilingüe hispano-canadiense; edición independiente y diseño gráfico editorial"
+                    },
+                    {
+                        "row":  157,
+                        "col":  "AU",
+                        "value":  "https://www.bolerium.com/pages/books/250965/juan-escareno/mare-magnum-with-english-translation"
+                    },
+                    {
+                        "row":  157,
+                        "col":  "AV",
+                        "value":  "https://dialogos.ca/2014/11/nuestra-palabra-awards-ceremony/"
+                    },
+                    {
+                        "row":  157,
+                        "col":  "AW",
+                        "value":  "https://hispanophone.ca/2021/01/21/canada-busca-nuevas-narrativas-en-los-libros-en-espanol/"
+                    },
+                    {
+                        "row":  157,
+                        "col":  "AY",
+                        "value":  "completado_lote_65"
+                    }
+                ]
+}

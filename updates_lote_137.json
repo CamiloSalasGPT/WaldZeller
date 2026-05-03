@@ -1,0 +1,184 @@
+{
+  "updates": [
+    {
+      "row": 248,
+      "col": "AX",
+      "value": "No se encontro una fuente externa verificable para identificar con seguridad a David Yehoshua Kornfel en este ciclo y el registro no conserva notas internas adicionales."
+    },
+    {
+      "row": 248,
+      "col": "BA",
+      "value": "Resena provisional: David Yehoshua Kornfel figura en el inventario en una pieza de un folio sin notas internas complementarias. Procedencia de los datos firmes: titulo del registro (C248), foliacion (W248) y rango cronologico general del expediente (M248-N248). En este ciclo no se localizaron fuentes externas confiables que permitan fijar identidad publica, profesion o vinculo con el fondo."
+    },
+    {
+      "row": 248,
+      "col": "AY",
+      "value": "resena_provisional_lote_137"
+    },
+    {
+      "row": 274,
+      "col": "AX",
+      "value": "No se encontro una fuente externa verificable para identificar con seguridad a Vivi Ludlow en este ciclo y el registro no conserva notas internas adicionales."
+    },
+    {
+      "row": 274,
+      "col": "BA",
+      "value": "Resena provisional: Vivi Ludlow aparece en el inventario en una pieza de un folio sin notas internas complementarias. Procedencia de los datos firmes: titulo del registro (C274), foliacion (W274) y rango cronologico general del expediente (M274-N274). En este ciclo las busquedas externas no devolvieron coincidencias suficientemente solidas para asociar el nombre con una trayectoria publica precisa."
+    },
+    {
+      "row": 274,
+      "col": "AY",
+      "value": "resena_provisional_lote_137"
+    },
+    {
+      "row": 300,
+      "col": "AX",
+      "value": "No se encontro una fuente externa verificable para identificar con seguridad a Linda McDougall en este ciclo y el registro no conserva notas internas adicionales."
+    },
+    {
+      "row": 300,
+      "col": "BA",
+      "value": "Resena provisional: Linda McDougall figura en el inventario en una pieza de un folio sin notas internas complementarias. Procedencia de los datos firmes: titulo del registro (C300), foliacion (W300) y rango cronologico general del expediente (M300-N300). En este ciclo no se localizaron fuentes externas confiables que permitan precisar identidad, ocupacion o relacion con el fondo."
+    },
+    {
+      "row": 300,
+      "col": "AY",
+      "value": "resena_provisional_lote_137"
+    },
+    {
+      "row": 313,
+      "col": "AX",
+      "value": "No se encontro una fuente externa verificable para identificar con seguridad a Nancy Miller en este ciclo y el registro no conserva notas internas adicionales."
+    },
+    {
+      "row": 313,
+      "col": "BA",
+      "value": "Resena provisional: Nancy Miller aparece en el inventario en una pieza de un folio sin notas internas complementarias. Procedencia de los datos firmes: titulo del registro (C313), foliacion (W313) y rango cronologico general del expediente (M313-N313). Debido a la abundancia de homonimos, la identificacion publica de la persona sigue abierta."
+    },
+    {
+      "row": 313,
+      "col": "AY",
+      "value": "resena_provisional_lote_137"
+    },
+    {
+      "row": 324,
+      "col": "AX",
+      "value": "No se encontro una fuente externa verificable para identificar con seguridad a Federic Munoz en este ciclo. Se conserva la grafia del titulo tal como aparece en el inventario."
+    },
+    {
+      "row": 324,
+      "col": "BA",
+      "value": "Resena provisional: Federic Munoz figura en el inventario en una pieza de un folio y no conserva notas internas complementarias. Procedencia de los datos firmes: titulo del registro (C324), foliacion (W324) y rango cronologico general del expediente (M324-N324). En este ciclo no se localizaron fuentes externas confiables para confirmar si la grafia del nombre corresponde a la forma definitiva o a una variante del catalogo."
+    },
+    {
+      "row": 324,
+      "col": "AY",
+      "value": "resena_provisional_lote_137"
+    },
+    {
+      "row": 335,
+      "col": "AX",
+      "value": "No se encontro una fuente externa verificable para identificar con seguridad a Martin Naarmann en este ciclo y el registro no conserva notas internas adicionales."
+    },
+    {
+      "row": 335,
+      "col": "BA",
+      "value": "Resena provisional: Martin Naarmann aparece en el inventario en una pieza de un folio sin notas internas complementarias. Procedencia de los datos firmes: titulo del registro (C335), foliacion (W335) y rango cronologico general del expediente (M335-N335). En este ciclo las busquedas externas ofrecieron resultados para otras personas del apellido Naarmann, pero ninguno permitio identificar con seguridad al corresponsal del fondo."
+    },
+    {
+      "row": 335,
+      "col": "AY",
+      "value": "resena_provisional_lote_137"
+    },
+    {
+      "row": 362,
+      "col": "AX",
+      "value": "No se encontro una fuente externa verificable para identificar con seguridad a Jorge Palacios en este ciclo y el registro no conserva notas internas adicionales."
+    },
+    {
+      "row": 362,
+      "col": "BA",
+      "value": "Resena provisional: Jorge Palacios figura en el inventario en una pieza de un folio sin notas internas complementarias. Procedencia de los datos firmes: titulo del registro (C362), foliacion (W362) y rango cronologico general del expediente (M362-N362). Debido a la abundancia de homonimos, la identificacion publica de la persona sigue abierta."
+    },
+    {
+      "row": 362,
+      "col": "AY",
+      "value": "resena_provisional_lote_137"
+    },
+    {
+      "row": 387,
+      "col": "AX",
+      "value": "No se encontro una fuente externa verificable para identificar con seguridad a Derly Romero en este ciclo y el registro no conserva notas internas adicionales."
+    },
+    {
+      "row": 387,
+      "col": "BA",
+      "value": "Resena provisional: Derly Romero aparece en el inventario en una pieza de un folio sin notas internas complementarias. Procedencia de los datos firmes: titulo del registro (C387), foliacion (W387) y rango cronologico general del expediente (M387-N387). En este ciclo no se localizaron fuentes externas confiables para fijar identidad o actividad de la persona."
+    },
+    {
+      "row": 387,
+      "col": "AY",
+      "value": "resena_provisional_lote_137"
+    },
+    {
+      "row": 425,
+      "col": "AX",
+      "value": "No se encontro una fuente externa verificable para identificar con seguridad a Rodrigo Federico Thut en este ciclo. Los resultados localizados fueron demasiado fragmentarios o ambiguos para asociarlos con el expediente."
+    },
+    {
+      "row": 425,
+      "col": "BA",
+      "value": "Resena provisional: Rodrigo Federico Thut figura en el inventario en una pieza de un folio sin notas internas complementarias. Procedencia de los datos firmes: titulo del registro (C425), foliacion (W425) y rango cronologico general del expediente (M425-N425). En este ciclo las busquedas externas ofrecieron menciones aisladas del apellido Thut, pero ninguna permitio vincular con seguridad a la persona del expediente."
+    },
+    {
+      "row": 425,
+      "col": "AY",
+      "value": "resena_provisional_lote_137"
+    },
+    {
+      "row": 430,
+      "col": "AX",
+      "value": "No se encontro una fuente externa verificable para identificar con seguridad a Aldo Torres en este ciclo y el registro no conserva notas internas adicionales."
+    },
+    {
+      "row": 430,
+      "col": "BA",
+      "value": "Resena provisional: Aldo Torres aparece en el inventario en una pieza de un folio sin notas internas complementarias. Procedencia de los datos firmes: titulo del registro (C430), foliacion (W430) y rango cronologico general del expediente (M430-N430). Debido a la abundancia de homonimos, la identificacion publica de la persona sigue abierta."
+    },
+    {
+      "row": 430,
+      "col": "AY",
+      "value": "resena_provisional_lote_137"
+    },
+    {
+      "row": 436,
+      "col": "AX",
+      "value": "No se encontro una fuente externa verificable para identificar con seguridad a Aisha Utzing en este ciclo. Las busquedas no devolvieron coincidencias documentales claras con ese nombre."
+    },
+    {
+      "row": 436,
+      "col": "BA",
+      "value": "Resena provisional: Aisha Utzing figura en el inventario en una pieza de un folio sin notas internas complementarias. Procedencia de los datos firmes: titulo del registro (C436), foliacion (W436) y rango cronologico general del expediente (M436-N436). En este ciclo las busquedas externas no ofrecieron coincidencias fiables para establecer identidad, profesion o vinculo con el fondo."
+    },
+    {
+      "row": 436,
+      "col": "AY",
+      "value": "resena_provisional_lote_137"
+    },
+    {
+      "row": 458,
+      "col": "AX",
+      "value": "No se encontro una fuente externa verificable para identificar con seguridad a Richard Wilson en este ciclo y el registro no conserva notas internas adicionales."
+    },
+    {
+      "row": 458,
+      "col": "BA",
+      "value": "Resena provisional: Richard Wilson aparece en el inventario en una pieza de un folio sin notas internas complementarias. Procedencia de los datos firmes: titulo del registro (C458), foliacion (W458) y rango cronologico general del expediente (M458-N458). Debido a la abundancia de homonimos, la identificacion publica de la persona sigue abierta."
+    },
+    {
+      "row": 458,
+      "col": "AY",
+      "value": "resena_provisional_lote_137"
+    }
+  ]
+}

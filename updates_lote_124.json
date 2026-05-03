@@ -1,0 +1,54 @@
+{
+  "updates": [
+    {
+      "row": 179,
+      "col": "D",
+      "value": "1979-09-03"
+    },
+    {
+      "row": 179,
+      "col": "F",
+      "value": "Cadiz, Andalucia, Espana"
+    },
+    {
+      "row": 179,
+      "col": "AQ",
+      "value": "Cantaor flamenco"
+    },
+    {
+      "row": 179,
+      "col": "AR",
+      "value": "Compositor"
+    },
+    {
+      "row": 179,
+      "col": "AS",
+      "value": "Interprete y cantaor acompanante"
+    },
+    {
+      "row": 179,
+      "col": "AT",
+      "value": "Cantaor gaditano criado en el barrio del Mentidero; debuto en el Teatro Jose Maria Peman a los 16 anos, ha trabajado en peñas y tablaos, y ha desarrollado carrera como solista y como cantaor de conservatorio y companias de baile"
+    },
+    {
+      "row": 179,
+      "col": "AU",
+      "value": "https://www.juntadeandalucia.es/cultura/agendaculturaldeandalucia/evento/el-cantaor-raul-galvez-en-sanlucar-de-barrameda"
+    },
+    {
+      "row": 179,
+      "col": "AV",
+      "value": "https://elartedevivirelflamenco.com/cantaores1195.html"
+    },
+    {
+      "row": 179,
+      "col": "AW",
+      "value": "https://transparencia.cadiz.es/flamenco-cantina-del-majareta-por-raul-galvez-gran-teatro-falla/"
+    },
+    {
+      "row": 179,
+      "col": "AY",
+      "value": "completado_lote_124"
+    }
+  ]
+}

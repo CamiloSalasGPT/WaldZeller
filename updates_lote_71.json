@@ -1,0 +1,54 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  123,
+                        "col":  "D",
+                        "value":  "1968"
+                    },
+                    {
+                        "row":  123,
+                        "col":  "F",
+                        "value":  "Santiago de Chile / Ciudad de México, México"
+                    },
+                    {
+                        "row":  123,
+                        "col":  "AQ",
+                        "value":  "Artista"
+                    },
+                    {
+                        "row":  123,
+                        "col":  "AR",
+                        "value":  "Pintora"
+                    },
+                    {
+                        "row":  123,
+                        "col":  "AS",
+                        "value":  "Collagista"
+                    },
+                    {
+                        "row":  123,
+                        "col":  "AT",
+                        "value":  "Pintura y collage contemporáneos; imaginario animal; vínculos entre memoria, naturaleza y metáfora visual"
+                    },
+                    {
+                        "row":  123,
+                        "col":  "AU",
+                        "value":  "https://www.artmajeur.com/danielacuellar"
+                    },
+                    {
+                        "row":  123,
+                        "col":  "AV",
+                        "value":  "https://www.artmajeur.com/danielacuellar/en/artworks/1939909/pajaro-muerto"
+                    },
+                    {
+                        "row":  123,
+                        "col":  "AW",
+                        "value":  "https://www.oaxaca-mio.com/celebres/francisco_toledo.htm"
+                    },
+                    {
+                        "row":  123,
+                        "col":  "AY",
+                        "value":  "completado_lote_71"
+                    }
+                ]
+}

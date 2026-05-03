@@ -1,0 +1,59 @@
+{
+    "updates":  [
+                    {
+                        "row":  74,
+                        "col":  "D",
+                        "value":  "1987"
+                    },
+                    {
+                        "row":  74,
+                        "col":  "E",
+                        "value":  "1995"
+                    },
+                    {
+                        "row":  74,
+                        "col":  "F",
+                        "value":  "Burnaby / Vancouver, British Columbia, Canada"
+                    },
+                    {
+                        "row":  74,
+                        "col":  "AQ",
+                        "value":  "Sello editorial"
+                    },
+                    {
+                        "row":  74,
+                        "col":  "AR",
+                        "value":  "Editorial independiente"
+                    },
+                    {
+                        "row":  74,
+                        "col":  "AS",
+                        "value":  "Prensa literaria"
+                    },
+                    {
+                        "row":  74,
+                        "col":  "AT",
+                        "value":  "Sello literario canadiense fundado en Burnaby; bajo Ronald y Veronica Hatch publico poesia, ficcion y ensayo canadiense antes de convertirse en Ronsdale Press"
+                    },
+                    {
+                        "row":  74,
+                        "col":  "AU",
+                        "value":  "https://ronsdalepress.com/pages/about"
+                    },
+                    {
+                        "row":  74,
+                        "col":  "AV",
+                        "value":  "https://books.bc.ca/in-memoriam-ronald-hatch/"
+                    },
+                    {
+                        "row":  74,
+                        "col":  "AW",
+                        "value":  "https://abcbookworld.com/writer/hatch-ronald-b/"
+                    },
+                    {
+                        "row":  74,
+                        "col":  "AY",
+                        "value":  "completado_lote_106"
+                    }
+                ]
+}

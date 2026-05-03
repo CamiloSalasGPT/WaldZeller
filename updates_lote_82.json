@@ -1,0 +1,49 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  386,
+                        "col":  "F",
+                        "value":  "Colombia / Oaxaca, México"
+                    },
+                    {
+                        "row":  386,
+                        "col":  "AQ",
+                        "value":  "Bailarina"
+                    },
+                    {
+                        "row":  386,
+                        "col":  "AR",
+                        "value":  "Coreógrafa"
+                    },
+                    {
+                        "row":  386,
+                        "col":  "AS",
+                        "value":  "Gestora cultural"
+                    },
+                    {
+                        "row":  386,
+                        "col":  "AT",
+                        "value":  "Danza contemporánea, afrocolombiana y africana; pedagogía artística; talleres y festivales culturales afrodescendientes en Oaxaca"
+                    },
+                    {
+                        "row":  386,
+                        "col":  "AU",
+                        "value":  "https://sic.cultura.gob.mx/ficha.php?table=artista\u0026table_id=339"
+                    },
+                    {
+                        "row":  386,
+                        "col":  "AV",
+                        "value":  "https://costachicanuestra.blogspot.com/2011/"
+                    },
+                    {
+                        "row":  386,
+                        "col":  "AW",
+                        "value":  "https://oaxaca.quadratin.com.mx/Inicia-el-primer-festival-cultural-de-los-pueblos-negros/"
+                    },
+                    {
+                        "row":  386,
+                        "col":  "AY",
+                        "value":  "completado_lote_82"
+                    }
+                ]
+}

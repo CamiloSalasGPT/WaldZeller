@@ -1,0 +1,49 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  147,
+                        "col":  "F",
+                        "value":  "Quebec, Canadá / Nueva York, Estados Unidos / Santiago, Chile"
+                    },
+                    {
+                        "row":  147,
+                        "col":  "AQ",
+                        "value":  "Donante de archivo"
+                    },
+                    {
+                        "row":  147,
+                        "col":  "AR",
+                        "value":  "Custodia documental"
+                    },
+                    {
+                        "row":  147,
+                        "col":  "AS",
+                        "value":  "Figura de red literaria"
+                    },
+                    {
+                        "row":  147,
+                        "col":  "AT",
+                        "value":  "Archivo de Rosamel del Valle; vanguardias chilenas y surrealismo; mediación documental entre Nueva York y Santiago de Chile"
+                    },
+                    {
+                        "row":  147,
+                        "col":  "AU",
+                        "value":  "https://www.ucpress.edu/books/eva-the-fugitive/paper"
+                    },
+                    {
+                        "row":  147,
+                        "col":  "AV",
+                        "value":  "https://www.memoriachilena.gob.cl/602/w3-article-798.html"
+                    },
+                    {
+                        "row":  147,
+                        "col":  "AW",
+                        "value":  "https://www.bibliotecanacionaldigital.gob.cl/bnd/623/w3-article-583402.html"
+                    },
+                    {
+                        "row":  147,
+                        "col":  "AY",
+                        "value":  "completado_lote_90"
+                    }
+                ]
+}

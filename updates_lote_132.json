@@ -1,0 +1,79 @@
+{
+  "updates": [
+    {
+      "row": 286,
+      "col": "AX",
+      "value": "Nota interna del catalogo: 'Amigos'. No se encontro una fuente externa verificable para identificar a Martha Elba Martinez Velazco en este ciclo."
+    },
+    {
+      "row": 286,
+      "col": "BA",
+      "value": "Resena provisional: el inventario registra a Martha Elba Martinez Velazco en una pieza de un folio y la define internamente como parte del circulo de amistades. Procedencia de los datos: titulo del registro (C286), nota interna del catalogo (AX286 original) y foliacion (W286). En este ciclo no se localizaron fuentes externas confiables para confirmar identidad publica, profesion o lugar. Lo unico firme por ahora es la relacion archivistica de amistad consignada por el propio catalogo."
+    },
+    {
+      "row": 286,
+      "col": "AY",
+      "value": "resena_provisional_lote_132"
+    },
+    {
+      "row": 293,
+      "col": "AX",
+      "value": "Nota interna del catalogo: 'Amigos'. No se encontro una fuente externa verificable para identificar a Cate Mathis en este ciclo."
+    },
+    {
+      "row": 293,
+      "col": "BA",
+      "value": "Resena provisional: Cate Mathis aparece en el inventario en una pieza de un folio y la unica caracterizacion firme es su inclusion dentro del ambito de amistades del archivo. Procedencia de los datos: titulo del registro (C293), nota interna del catalogo (AX293 original) y foliacion (W293). No se localizaron fuentes externas confiables que permitan confirmar si se trata de una artista, colaboradora, amiga o familiar ampliada; por ahora solo puede afirmarse el vinculo amistoso consignado por el catalogo."
+    },
+    {
+      "row": 293,
+      "col": "AY",
+      "value": "resena_provisional_lote_132"
+    },
+    {
+      "row": 302,
+      "col": "AX",
+      "value": "Nota interna del catalogo: 'Hermano del papa de Susana'. No se encontro una fuente externa verificable para identificar publicamente a Roberto (Robi) Medina en este ciclo."
+    },
+    {
+      "row": 302,
+      "col": "BA",
+      "value": "Resena provisional: Roberto Medina, identificado en el titulo como 'Robi', aparece en el inventario en una pieza de un folio y la nota interna lo define como hermano del papa de Susana. Procedencia de los datos: titulo del registro (C302), nota interna del catalogo (AX302 original) y foliacion (W302). Esta es una informacion genealogica interna valiosa para el fondo, aunque en este ciclo no se localizaron fuentes externas confiables para confirmar identidad civil, profesion o lugar de residencia. Por ahora debe tratarse como un parentesco archivistico no corroborado fuera del catalogo."
+    },
+    {
+      "row": 302,
+      "col": "AY",
+      "value": "resena_provisional_lote_132"
+    },
+    {
+      "row": 344,
+      "col": "AX",
+      "value": "Nota interna del catalogo: 'Amigos'. No se encontro una fuente externa verificable para identificar a Angela Ojeda en este ciclo."
+    },
+    {
+      "row": 344,
+      "col": "BA",
+      "value": "Resena provisional: Angela Ojeda figura en el inventario en una pieza de un folio y la unica informacion firme disponible es su inclusion dentro de la red de amistades del archivo. Procedencia de los datos: titulo del registro (C344), nota interna del catalogo (AX344 original) y foliacion (W344). En este ciclo no se localizaron fuentes externas confiables para fijar identidad, ocupacion o ubicacion. La ficha queda descrita por ahora como registro de amistad dentro del fondo."
+    },
+    {
+      "row": 344,
+      "col": "AY",
+      "value": "resena_provisional_lote_132"
+    },
+    {
+      "row": 382,
+      "col": "AX",
+      "value": "Nota interna del catalogo: 'Castañon, Adolfo; Amigos'. No se encontro una fuente externa verificable para identificar con seguridad a Magdalena del Rio en este ciclo."
+    },
+    {
+      "row": 382,
+      "col": "BA",
+      "value": "Resena provisional: Magdalena del Rio aparece en el inventario en una pieza de un folio y la nota interna la relaciona con Adolfo Castanon y con el circulo de amistades del fondo. Procedencia de los datos: titulo del registro (C382), nota interna del catalogo (AX382 original) y foliacion (W382). En este ciclo no se localizaron fuentes externas confiables que permitan distinguir a la persona exacta entre posibles homonimos o precisar su actividad. Lo verificable por ahora es la relacion archivistica con un entorno amistoso y con el nombre Castanon consignado por el catalogo."
+    },
+    {
+      "row": 382,
+      "col": "AY",
+      "value": "resena_provisional_lote_132"
+    }
+  ]
+}

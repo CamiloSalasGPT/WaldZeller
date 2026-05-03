@@ -1,0 +1,49 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  424,
+                        "col":  "F",
+                        "value":  "Tapachula, Chiapas, México / Guatemala"
+                    },
+                    {
+                        "row":  424,
+                        "col":  "AQ",
+                        "value":  "Encuentro cultural"
+                    },
+                    {
+                        "row":  424,
+                        "col":  "AR",
+                        "value":  "Programa binacional"
+                    },
+                    {
+                        "row":  424,
+                        "col":  "AS",
+                        "value":  "Evento de hermanamiento"
+                    },
+                    {
+                        "row":  424,
+                        "col":  "AT",
+                        "value":  "Intercambio cultural entre Guatemala y México; marimbas, exposición artística y reactivación turística/comercial fronteriza en el Museo de Tapachula"
+                    },
+                    {
+                        "row":  424,
+                        "col":  "AU",
+                        "value":  "https://guatemala.gob.gt/encuentro-cultural-en-tapachula-marca-reactivacion-de-intercambio-entre-guatemala-y-mexico-en-frontera/"
+                    },
+                    {
+                        "row":  424,
+                        "col":  "AV",
+                        "value":  "https://agn.gt/guatemala-y-mexico-reactivan-intercambio-cultural/"
+                    },
+                    {
+                        "row":  424,
+                        "col":  "AW",
+                        "value":  "https://radiotgw.gob.gt/realizan-encuentro-cultural-de-hermanamiento-en-tapachula-chiapas-mexico/"
+                    },
+                    {
+                        "row":  424,
+                        "col":  "AY",
+                        "value":  "completado_lote_86"
+                    }
+                ]
+}

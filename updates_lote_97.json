@@ -1,0 +1,49 @@
+{
+    "updates":  [
+                    {
+                        "row":  158,
+                        "col":  "F",
+                        "value":  "Santiago, Chile"
+                    },
+                    {
+                        "row":  158,
+                        "col":  "AQ",
+                        "value":  "Critico literario"
+                    },
+                    {
+                        "row":  158,
+                        "col":  "AR",
+                        "value":  "Ensayista"
+                    },
+                    {
+                        "row":  158,
+                        "col":  "AS",
+                        "value":  "Colaborador de revistas culturales"
+                    },
+                    {
+                        "row":  158,
+                        "col":  "AT",
+                        "value":  "Critica literaria chilena sobre narrativa y poesia; colaboraciones en La Nacion, Pluma y Pincel y la revista chileno-canadiense El Espiritu del Valle"
+                    },
+                    {
+                        "row":  158,
+                        "col":  "AU",
+                        "value":  "https://www.bibliotecanacionaldigital.gob.cl/bnd/628/w3-propertyvalue-281045.html"
+                    },
+                    {
+                        "row":  158,
+                        "col":  "AV",
+                        "value":  "https://www.bibliotecanacionaldigital.gob.cl/bnd/628/w3-article-246360.html"
+                    },
+                    {
+                        "row":  158,
+                        "col":  "AW",
+                        "value":  "https://cedam.cl/revistas/el-espiritu-del-valle/"
+                    },
+                    {
+                        "row":  158,
+                        "col":  "AY",
+                        "value":  "completado_lote_97"
+                    }
+                ]
+}

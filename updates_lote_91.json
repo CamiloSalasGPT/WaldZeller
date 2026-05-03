@@ -1,0 +1,59 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  299,
+                        "col":  "D",
+                        "value":  "1923"
+                    },
+                    {
+                        "row":  299,
+                        "col":  "E",
+                        "value":  "2017"
+                    },
+                    {
+                        "row":  299,
+                        "col":  "F",
+                        "value":  "Listowel / Toronto / Guelph, Ontario, Canadá; Guadalajara, México"
+                    },
+                    {
+                        "row":  299,
+                        "col":  "AQ",
+                        "value":  "Trabajadora de imprenta"
+                    },
+                    {
+                        "row":  299,
+                        "col":  "AR",
+                        "value":  "Agente inmobiliaria"
+                    },
+                    {
+                        "row":  299,
+                        "col":  "AS",
+                        "value":  "Figura de red familiar/editorial"
+                    },
+                    {
+                        "row":  299,
+                        "col":  "AT",
+                        "value":  "Trayectoria laboral y familiar ligada a Ontario; trabajo en Ampersand Printing; movilidad tardía entre Canadá y Guadalajara"
+                    },
+                    {
+                        "row":  299,
+                        "col":  "AU",
+                        "value":  "https://www.tubmanfuneralhomes.com/obituaries/lillian-mcdonald"
+                    },
+                    {
+                        "row":  299,
+                        "col":  "AV",
+                        "value":  "https://www.ampersand.ca/about-us"
+                    },
+                    {
+                        "row":  299,
+                        "col":  "AW",
+                        "value":  "https://www.printaction.com/ampersand-wins-cippi-award-313/"
+                    },
+                    {
+                        "row":  299,
+                        "col":  "AY",
+                        "value":  "completado_lote_91"
+                    }
+                ]
+}

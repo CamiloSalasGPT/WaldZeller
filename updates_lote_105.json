@@ -1,0 +1,54 @@
+{
+    "updates":  [
+                    {
+                        "row":  200,
+                        "col":  "D",
+                        "value":  "1943"
+                    },
+                    {
+                        "row":  200,
+                        "col":  "F",
+                        "value":  "Winnipeg, Manitoba / Argenta, British Columbia, Canada"
+                    },
+                    {
+                        "row":  200,
+                        "col":  "AQ",
+                        "value":  "Pintor"
+                    },
+                    {
+                        "row":  200,
+                        "col":  "AR",
+                        "value":  "Dibujante"
+                    },
+                    {
+                        "row":  200,
+                        "col":  "AS",
+                        "value":  "Artista visual"
+                    },
+                    {
+                        "row":  200,
+                        "col":  "AT",
+                        "value":  "Pintura figurativa y abstracta, dibujo y cultura visual de Kootenay; trayectoria canadiense con obra en colecciones publicas y vida artistica compartida con Tuula en Argenta"
+                    },
+                    {
+                        "row":  200,
+                        "col":  "AU",
+                        "value":  "https://www.valleyvoice.ca/_PDF_2016/ValleyVoice190801web.pdf"
+                    },
+                    {
+                        "row":  200,
+                        "col":  "AV",
+                        "value":  "https://news.umanitoba.ca/school-of-art-gallery-reopening-with-three-feature-exhibitions/"
+                    },
+                    {
+                        "row":  200,
+                        "col":  "AW",
+                        "value":  "https://www.gallery.ca/collection/artwork/untitled-6314"
+                    },
+                    {
+                        "row":  200,
+                        "col":  "AY",
+                        "value":  "completado_lote_105"
+                    }
+                ]
+}

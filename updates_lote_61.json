@@ -1,0 +1,44 @@
+﻿{
+    "updates":  [
+                    {
+                        "row":  377,
+                        "col":  "AQ",
+                        "value":  "Investigadora"
+                    },
+                    {
+                        "row":  377,
+                        "col":  "AR",
+                        "value":  "Ensayista"
+                    },
+                    {
+                        "row":  377,
+                        "col":  "AS",
+                        "value":  "Académica"
+                    },
+                    {
+                        "row":  377,
+                        "col":  "AT",
+                        "value":  "Surrealismo literario en Chile y Latinoamérica; Grupo Mandrágora; poesía de Ludwig Zeller"
+                    },
+                    {
+                        "row":  377,
+                        "col":  "AU",
+                        "value":  "https://es.scribd.com/document/83328291/M-2011-Daniela-Soledad-Ramirez-Sepulveda"
+                    },
+                    {
+                        "row":  377,
+                        "col":  "AV",
+                        "value":  "https://latinoamericanos.posgrado.unam.mx/comiteacademico/documentos/Resolutivos/2014/2014%2C%20feb.pdf"
+                    },
+                    {
+                        "row":  377,
+                        "col":  "AW",
+                        "value":  "https://latinoamericanos.posgrado.unam.mx/comiteacademico/documentos/Resolutivos/2013/resolutivos-octubre-2013.pdf"
+                    },
+                    {
+                        "row":  377,
+                        "col":  "AY",
+                        "value":  "completado_lote_61"
+                    }
+                ]
+}

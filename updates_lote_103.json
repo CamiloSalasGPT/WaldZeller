@@ -1,0 +1,49 @@
+{
+    "updates":  [
+                    {
+                        "row":  88,
+                        "col":  "F",
+                        "value":  "Michoacan, Mexico"
+                    },
+                    {
+                        "row":  88,
+                        "col":  "AQ",
+                        "value":  "Artista visual"
+                    },
+                    {
+                        "row":  88,
+                        "col":  "AR",
+                        "value":  "Grabador"
+                    },
+                    {
+                        "row":  88,
+                        "col":  "AS",
+                        "value":  "Promotor cultural"
+                    },
+                    {
+                        "row":  88,
+                        "col":  "AT",
+                        "value":  "Grafica alternativa, patrimonio visual michoacano y gestion de exposiciones; colaboracion en proyectos vinculados al legado de Pablo O'Higgins y a muestras en Tiripetio"
+                    },
+                    {
+                        "row":  88,
+                        "col":  "AU",
+                        "value":  "https://cultura.michoacan.gob.mx/noticias/invitacion-talleres-artisticos-segundo-bimestre-cram-2012/"
+                    },
+                    {
+                        "row":  88,
+                        "col":  "AV",
+                        "value":  "https://www.lavozdemichoacan.com.mx/cultura/jueves/reportaje-pablo-ohiggins-patrimonio-universitario-del-centro-cultural-clavijero/"
+                    },
+                    {
+                        "row":  88,
+                        "col":  "AW",
+                        "value":  "https://sites.google.com/umich.mx/difusioncultural/cartelera-cultural"
+                    },
+                    {
+                        "row":  88,
+                        "col":  "AY",
+                        "value":  "completado_lote_103"
+                    }
+                ]
+}

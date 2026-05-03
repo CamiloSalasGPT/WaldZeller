@@ -1,0 +1,49 @@
+{
+    "updates":  [
+                    {
+                        "row":  135,
+                        "col":  "F",
+                        "value":  "Santiago, Chile / Ottawa, Ontario, Canada"
+                    },
+                    {
+                        "row":  135,
+                        "col":  "AQ",
+                        "value":  "Poeta"
+                    },
+                    {
+                        "row":  135,
+                        "col":  "AR",
+                        "value":  "Prosista"
+                    },
+                    {
+                        "row":  135,
+                        "col":  "AS",
+                        "value":  "Editor"
+                    },
+                    {
+                        "row":  135,
+                        "col":  "AT",
+                        "value":  "Poesia y edicion chileno-canadiense; compilacion de poesia chilena en Canada; impulso de proyectos editoriales y revistas literarias en Ottawa"
+                    },
+                    {
+                        "row":  135,
+                        "col":  "AU",
+                        "value":  "https://www.escritores.cl/suplementos/canada/luciano1.htm"
+                    },
+                    {
+                        "row":  135,
+                        "col":  "AV",
+                        "value":  "https://www.escritores.cl/base.php?f1=articulos%2Ftexto%2Flavoz.htm"
+                    },
+                    {
+                        "row":  135,
+                        "col":  "AW",
+                        "value":  "https://carmenrodriguez.ca/anthologies"
+                    },
+                    {
+                        "row":  135,
+                        "col":  "AY",
+                        "value":  "completado_lote_94"
+                    }
+                ]
+}

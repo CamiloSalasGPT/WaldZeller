@@ -1,0 +1,59 @@
+{
+    "updates":  [
+                    {
+                        "row":  439,
+                        "col":  "D",
+                        "value":  "1959"
+                    },
+                    {
+                        "row":  439,
+                        "col":  "E",
+                        "value":  "1998"
+                    },
+                    {
+                        "row":  439,
+                        "col":  "F",
+                        "value":  "Sheffield, Inglaterra / Oaxaca, Mexico"
+                    },
+                    {
+                        "row":  439,
+                        "col":  "AQ",
+                        "value":  "Escritor"
+                    },
+                    {
+                        "row":  439,
+                        "col":  "AR",
+                        "value":  "Critico de arte"
+                    },
+                    {
+                        "row":  439,
+                        "col":  "AS",
+                        "value":  "Poeta y traductor"
+                    },
+                    {
+                        "row":  439,
+                        "col":  "AT",
+                        "value":  "Narrativa, poesia, traduccion y critica literaria, cinematografica y artistica; figura clave para la reflexion critica sobre las artes plasticas en Oaxaca"
+                    },
+                    {
+                        "row":  439,
+                        "col":  "AU",
+                        "value":  "https://archivo.eluniversal.com.mx/cultura/6093.html"
+                    },
+                    {
+                        "row":  439,
+                        "col":  "AV",
+                        "value":  "https://www.elem.mx/autor/datos/125624"
+                    },
+                    {
+                        "row":  439,
+                        "col":  "AW",
+                        "value":  "https://sic.gob.mx/ficha.php?table=fondo_editorial&table_id=2996"
+                    },
+                    {
+                        "row":  439,
+                        "col":  "AY",
+                        "value":  "completado_lote_96"
+                    }
+                ]
+}

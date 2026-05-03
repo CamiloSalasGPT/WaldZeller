@@ -1,0 +1,19 @@
+{
+  "updates": [
+    {
+      "row": 317,
+      "col": "AX",
+      "value": "Nota interna del catalogo: 'Ferreira de Loanda, Fernando'. Fuente externa de contexto: repositorios de la UNAM documentan a Fernando Ferreira de Loanda como poeta y editor nacido en Luanda, Angola, figura importante de la literatura brasilena, pero no permiten identificar de forma directa a Alcira Morais."
+    },
+    {
+      "row": 317,
+      "col": "BA",
+      "value": "Resena provisional: Alcira Morais aparece en el inventario en una pieza de un folio y la principal pista contextual del expediente es la nota interna que la relaciona con Fernando Ferreira de Loanda. Procedencia de los datos archivisticos: titulo del registro (C317), nota interna del catalogo (AX317 original), foliacion (W317) y rango cronologico del expediente (M317-N317). Fuente externa de contexto: el repositorio de Libros OA de la UNAM describe a Fernando Ferreira de Loanda como poeta y editor nacido en Luanda, Angola, y protagonista de la literatura brasilena. Esa fuente ayuda a situar el entorno literario posible del expediente, pero no identifica por si misma a Alcira Morais."
+    },
+    {
+      "row": 317,
+      "col": "AY",
+      "value": "resena_provisional_lote_135"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+    "updates":  [
+                    {
+                        "row":  226,
+                        "col":  "F",
+                        "value":  "Chile"
+                    },
+                    {
+                        "row":  226,
+                        "col":  "AQ",
+                        "value":  "Poeta"
+                    },
+                    {
+                        "row":  226,
+                        "col":  "AR",
+                        "value":  "Autor de grabaciones poeticas"
+                    },
+                    {
+                        "row":  226,
+                        "col":  "AS",
+                        "value":  "Figura de recepcion critica literaria"
+                    },
+                    {
+                        "row":  226,
+                        "col":  "AT",
+                        "value":  "Poesia chilena contemporanea; libro Por la cerradura del espejo; presencia en grabaciones y antologias poeticas; recepcion critica sostenida en revistas chilenas"
+                    },
+                    {
+                        "row":  226,
+                        "col":  "AU",
+                        "value":  "https://www.bibliotecanacionaldigital.gob.cl/bnd/628/w3-article-270889.html"
+                    },
+                    {
+                        "row":  226,
+                        "col":  "AV",
+                        "value":  "https://revistas.udec.cl/index.php/atenea/issue/view/958"
+                    },
+                    {
+                        "row":  226,
+                        "col":  "AW",
+                        "value":  "https://leutun.es.tl/CATALOGO-CDS.htm"
+                    },
+                    {
+                        "row":  226,
+                        "col":  "AY",
+                        "value":  "completado_lote_98"
+                    }
+                ]
+}
